@@ -8,7 +8,7 @@
   "title": "A Mysterious Visitor",
   "titleZh": "神秘访客",
   "topicTag": "太空探索",
-  "coverImg": "./media/lesson-imgs/w01_cover.jpg",
+  "coverImg": "./media/lesson-imgs/w01_cover_hd.webp",
   "infographicImg": "./media/lesson-imgs/w01_infographic.jpg",
   "infographicCaptionZh": "教材第 10 页原版信息图：‘Oumuamua 穿越内太阳系的飞行轨迹（点击放大查看细节，回答阅读理解第 5 题）",
   "extraPhotos": [
@@ -1732,7 +1732,8 @@
             "Astronomers in Hawaii, Oct 2017",
             "Long and thin—like a cucumber",
             "Named ‘Oumuamua: “visitor from afar”"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w1_q1.webp"
         },
         {
           "id": "q2",
@@ -1745,7 +1746,8 @@
             "Simplest idea: a strangely shaped rock",
             "Perhaps knocked out of a far-off star system",
             "Speed increased after passing the sun!"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w1_q2.webp"
         },
         {
           "id": "q3",
@@ -1759,7 +1761,8 @@
             "Professor Loeb from Harvard University",
             "Could explain shape & speed change",
             "Maybe a spaceship exploring our solar system"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w1_q3.webp"
         },
         {
           "id": "q4",
@@ -1772,7 +1775,8 @@
             "Can no longer be seen from Earth",
             "Scientists still study the data",
             "Likely a mystery for years to come"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w1_q4.webp"
         }
       ],
       "modelText": "In October 2017, astronomers in Hawaii discovered a strange interstellar object. It was long and thin like a cucumber, so people named it ‘Oumuamua, which means “visitor from afar.” Nobody knows for sure what it is. Some scientists think it is simply a rock that was knocked out of a far-off star system. However, its speed increased after passing the sun. Therefore, Professor Abraham Loeb suggests it could be a piece of alien technology, maybe even a spaceship! Today, ‘Oumuamua can no longer be seen from Earth, so it will likely stay a mystery for many years to come.",

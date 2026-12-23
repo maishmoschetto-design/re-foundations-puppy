@@ -8,7 +8,7 @@
   "title": "The Lost City of Atlantis",
   "titleZh": "失落之城亚特兰蒂斯",
   "topicTag": "历史传奇",
-  "coverImg": "./media/lesson-imgs/w02_cover_raw.jpg",
+  "coverImg": "./media/lesson-imgs/w02_cover_hd.webp",
   "extraPhotos": [
     {
       "url": "./media/lesson-imgs/w02_yonaguni_photo.jpg",
@@ -1610,7 +1610,8 @@
             "Written over 2,000 years ago",
             "Rich island in the Atlantic Ocean",
             "People got greedy → earthquakes → sank!"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w2_q1.webp"
         },
         {
           "id": "w2q2",
@@ -1624,7 +1625,8 @@
             "Reported remains near Cyprus",
             "Later realized structures were natural",
             "Not man-made!"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w2_q2.webp"
         },
         {
           "id": "w2q3",
@@ -1637,7 +1639,8 @@
             "Author of Meet Me in Atlantis",
             "Looked in Morocco near the Atlantic",
             "Found similar red & black stones"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w2_q3.webp"
         },
         {
           "id": "w2q4",
@@ -1651,7 +1654,8 @@
             "Purpose: teach not to be greedy",
             "Richard Ellis: no solid evidence",
             "Still a mystery today"
-          ]
+          ],
+          "imgUrl": "./media/oral/oral_w2_q4.webp"
         }
       ],
       "modelText": "More than two thousand years ago, the Greek writer Plato wrote about Atlantis, a rich island in the Atlantic Ocean. When its people became greedy, earthquakes and big waves struck, and Atlantis finally sank into the sea. Many explorers have tried to find it. Robert Sarmast looked near Cyprus, but the structures were natural, not man-made. Mark Adams looked in Morocco because he found similar red and black stones there. However, most experts like Richard Ellis say there is no solid evidence. So Atlantis may just be a story to teach us not to be greedy—and the mystery continues!",
