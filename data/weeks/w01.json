@@ -1,0 +1,1901 @@
+{
+  "id": "w01",
+  "weekNumber": 1,
+  "unitNumber": 1,
+  "part": "A",
+  "unitTitle": "Mysteries",
+  "unitTitleZh": "未解之谜",
+  "title": "A Mysterious Visitor",
+  "titleZh": "神秘访客",
+  "topicTag": "太空探索",
+  "coverImg": "./media/lesson-imgs/w01_cover.jpg",
+  "infographicImg": "./media/lesson-imgs/w01_infographic.jpg",
+  "infographicCaptionZh": "教材第 10 页原版信息图：‘Oumuamua 穿越内太阳系的飞行轨迹（点击放大查看细节，回答阅读理解第 5 题）",
+  "extraPhotos": [
+    {
+      "url": "./media/lesson-imgs/u01_sailing_stones.jpg",
+      "captionEn": "California’s “sailing stones” move across icy ground pushed by strong winds.",
+      "captionZh": "单元热身图：加州“会走路的石头”其实是被强风在冰面上吹动的。"
+    },
+    {
+      "url": "./media/lesson-imgs/w01_loeb.jpg",
+      "captionEn": "Professor Abraham Loeb suggested ‘Oumuamua could be an alien spaceship.",
+      "captionZh": "哈佛大学教授阿维·勒布提出了“可能是外星飞船”的大胆猜想。"
+    },
+    {
+      "url": "./media/lesson-imgs/w01_crop_circles_photo.jpg",
+      "captionEn": "Crop circles are unusual shapes made by pushing crops down in a field.",
+      "captionZh": "麦田怪圈：词汇练习短文配图。"
+    }
+  ],
+  "passageAudioUrl": "./media/audio/w01_passage.mp3",
+  "passageAudioDuration": 170.89,
+  "vocab": [
+    {
+      "id": "w01:strange",
+      "word": "strange",
+      "ipa": "/streɪndʒ/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "unusual or unexpected, and difficult to explain",
+      "defZh": "奇怪的；异常的",
+      "exampleEn": "A strange object was moving through the solar system.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：strangely (adv.)",
+      "imgUrl": "./media/vocab-imgs/w01_strange.png",
+      "audioSlug": "strange"
+    },
+    {
+      "id": "w01:object",
+      "word": "object",
+      "ipa": "/ˈɒbdʒɪkt/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "a physical thing that has a shape and can be seen or touched",
+      "defZh": "物体；物件",
+      "exampleEn": "A strange object was moving through the solar system.",
+      "examplePage": "p. 9",
+      "expansion": "",
+      "imgUrl": "./media/vocab-imgs/w01_object.png",
+      "audioSlug": "object"
+    },
+    {
+      "id": "w01:thin",
+      "word": "thin",
+      "ipa": "/θɪn/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "having a small width in relation to its length",
+      "defZh": "细长的；薄的",
+      "exampleEn": "It was long and thin—like a cucumber.",
+      "examplePage": "p. 9",
+      "expansion": "反义：thick",
+      "imgUrl": "./media/vocab-imgs/w01_thin.png",
+      "audioSlug": "thin"
+    },
+    {
+      "id": "w01:speed",
+      "word": "speed",
+      "ipa": "/spiːd/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "the rate at which somebody or something moves",
+      "defZh": "速度",
+      "exampleEn": "The object’s speed and direction also showed something surprising.",
+      "examplePage": "p. 9",
+      "expansion": "",
+      "imgUrl": "./media/vocab-imgs/w01_speed.png",
+      "audioSlug": "speed"
+    },
+    {
+      "id": "w01:knock",
+      "word": "knock",
+      "ipa": "/nɒk/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to hit something and cause it to move suddenly",
+      "defZh": "碰撞；撞出",
+      "exampleEn": "Perhaps it was knocked out of a far-off star system.",
+      "examplePage": "p. 9",
+      "expansion": "",
+      "imgUrl": "./media/vocab-imgs/w01_knock.png",
+      "audioSlug": "knock"
+    },
+    {
+      "id": "w01:far-off",
+      "word": "far-off",
+      "ipa": "/ˌfɑː ˈɒf/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "situated at a great distance in space or time",
+      "defZh": "遥远的",
+      "exampleEn": "Perhaps it was knocked out of a far-off star system.",
+      "examplePage": "p. 9",
+      "expansion": "近义：distant · 反义：nearby",
+      "imgUrl": "./media/vocab-imgs/w01_far_off.png",
+      "audioSlug": "far_off"
+    },
+    {
+      "id": "w01:pass",
+      "word": "pass",
+      "ipa": "/pɑːs/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to move past someone or something",
+      "defZh": "经过；越过",
+      "exampleEn": "However, astronomers saw that its speed increased after passing the sun.",
+      "examplePage": "p. 9",
+      "expansion": "易混：passed (动词过去式) vs past (介词)",
+      "imgUrl": "./media/vocab-imgs/w01_pass.png",
+      "audioSlug": "pass"
+    },
+    {
+      "id": "w01:suggest",
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to put forward an idea, explanation or possible course of action for consideration",
+      "defZh": "提出；认为",
+      "exampleEn": "Some scientists therefore suggest a different theory.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：suggestion (n.) · 近义：propose",
+      "imgUrl": "./media/vocab-imgs/w01_suggest.png",
+      "audioSlug": "suggest"
+    },
+    {
+      "id": "w01:theory",
+      "word": "theory",
+      "ipa": "/ˈθɪəri/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "a set of ideas intended to explain a fact or event, especially in science",
+      "defZh": "理论；解释",
+      "exampleEn": "Some scientists therefore suggest a different theory.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：theoretical (adj.)",
+      "imgUrl": "./media/vocab-imgs/w01_theory.png",
+      "audioSlug": "theory"
+    },
+    {
+      "id": "w01:technology",
+      "word": "technology",
+      "ipa": "/tekˈnɒlədʒi/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "the practical application of scientific knowledge, especially in machines and processes",
+      "defZh": "技术；科技",
+      "exampleEn": "“‘Oumuamua could be a piece of alien technology,” says Professor Abraham Loeb from Harvard University.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：technological (adj.)",
+      "imgUrl": "./media/vocab-imgs/w01_technology.png",
+      "audioSlug": "technology"
+    },
+    {
+      "id": "w01:maybe",
+      "word": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pos": "adv.",
+      "category": "core",
+      "defEn": "used when something is possible but not certain",
+      "defZh": "也许；可能",
+      "exampleEn": "Maybe ‘Oumuamua was a spaceship that came to explore our solar system.",
+      "examplePage": "p. 9",
+      "expansion": "近义：perhaps",
+      "imgUrl": "./media/vocab-imgs/w01_maybe.png",
+      "audioSlug": "maybe"
+    },
+    {
+      "id": "w01:explore",
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔː/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to travel around or examine a place in order to discover more about it",
+      "defZh": "探索",
+      "exampleEn": "Maybe ‘Oumuamua was a spaceship that came to explore our solar system.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：explorer (n.), exploration (n.)",
+      "imgUrl": "./media/vocab-imgs/w01_explore.png",
+      "audioSlug": "explore"
+    },
+    {
+      "id": "w01:possibility",
+      "word": "possibility",
+      "ipa": "/ˌpɒsəˈbɪləti/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "something that may happen, exist or prove to be true",
+      "defZh": "可能性",
+      "exampleEn": "“All possibilities should be considered,” says Loeb.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：possible (adj.) · 反义：impossibility",
+      "imgUrl": "./media/vocab-imgs/w01_possibility.png",
+      "audioSlug": "possibility"
+    },
+    {
+      "id": "w01:consider",
+      "word": "consider",
+      "ipa": "/kənˈsɪdə/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to think carefully about an idea, fact or possibility before forming a judgement",
+      "defZh": "考虑；仔细思考",
+      "exampleEn": "“All possibilities should be considered,” says Loeb.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：consideration (n.)",
+      "imgUrl": "./media/vocab-imgs/w01_consider.png",
+      "audioSlug": "consider"
+    },
+    {
+      "id": "w01:likely",
+      "word": "likely",
+      "ipa": "/ˈlaɪkli/",
+      "pos": "adv.",
+      "category": "core",
+      "defEn": "probably; in all probability",
+      "defZh": "很可能；大概",
+      "exampleEn": "‘Oumuamua will likely be a mystery for many years to come.",
+      "examplePage": "p. 9",
+      "expansion": "近义：probably · 同根词：likelihood (n.)",
+      "imgUrl": "./media/vocab-imgs/w01_likely.png",
+      "audioSlug": "likely"
+    },
+    {
+      "id": "w01:mystery",
+      "word": "mystery",
+      "ipa": "/ˈmɪstri/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "something whose nature or cause cannot easily be understood or explained",
+      "defZh": "谜；神秘事物",
+      "exampleEn": "‘Oumuamua will likely be a mystery for many years to come.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：mysterious (adj.) · 近义：puzzle",
+      "imgUrl": "./media/vocab-imgs/w01_mystery.png",
+      "audioSlug": "mystery"
+    },
+    {
+      "id": "w01:knock out of",
+      "word": "knock out of",
+      "ipa": "/nɒk aʊt əv/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "to force somebody or something out of a position or place by hitting it",
+      "defZh": "使……脱离；撞出……",
+      "exampleEn": "Perhaps it was knocked out of a far-off star system.",
+      "examplePage": "p. 9",
+      "expansion": "搭配：be knocked out of + 地点/轨道",
+      "imgUrl": null,
+      "audioSlug": "knock_out_of"
+    },
+    {
+      "id": "w01:no longer",
+      "word": "no longer",
+      "ipa": "/nəʊ ˈlɒŋɡə/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "not continuing to exist, happen or be true as before",
+      "defZh": "不再",
+      "exampleEn": "‘Oumuamua can no longer be seen from Earth.",
+      "examplePage": "p. 9",
+      "expansion": "近义：not ... any more",
+      "imgUrl": null,
+      "audioSlug": "no_longer"
+    },
+    {
+      "id": "w01:for years to come",
+      "word": "for years to come",
+      "ipa": "/fɔː jɪəz tə kʌm/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "for a long period of time extending into the future",
+      "defZh": "在未来许多年里",
+      "exampleEn": "‘Oumuamua will likely be a mystery for many years to come.",
+      "examplePage": "p. 9",
+      "expansion": "常放在句末表达长期趋势",
+      "imgUrl": null,
+      "audioSlug": "for_years_to_come"
+    },
+    {
+      "id": "w01:astronomer",
+      "word": "astronomer",
+      "ipa": "/əˈstrɒnəmə/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "a scientist who studies objects in space, such as stars and planets",
+      "defZh": "天文学家",
+      "exampleEn": "In October 2017, astronomers in Hawaii saw something surprising.",
+      "examplePage": "p. 9",
+      "expansion": "同根词：astronomy (n.), astronomical (adj.)",
+      "imgUrl": "./media/vocab-imgs/w01_astronomer.png",
+      "audioSlug": "astronomer"
+    },
+    {
+      "id": "w01:solar system",
+      "word": "solar system",
+      "ipa": "/ˈsəʊlə ˌsɪstəm/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "the sun, the planets orbiting it and all the other objects travelling around it",
+      "defZh": "太阳系",
+      "exampleEn": "A strange object was moving through the solar system.",
+      "examplePage": "p. 9",
+      "expansion": "固定短语：the solar system",
+      "imgUrl": "./media/vocab-imgs/w01_solar_system.png",
+      "audioSlug": "solar_system"
+    },
+    {
+      "id": "w01:asteroid",
+      "word": "asteroid",
+      "ipa": "/ˈæstərɔɪd/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "one of the small rocky bodies that orbit the sun",
+      "defZh": "小行星",
+      "exampleEn": "They had seen many asteroids before, but this was something different.",
+      "examplePage": "p. 9",
+      "expansion": "复数：asteroids",
+      "imgUrl": "./media/vocab-imgs/w01_asteroid.png",
+      "audioSlug": "asteroid"
+    },
+    {
+      "id": "w01:interstellar",
+      "word": "interstellar",
+      "ipa": "/ˌɪntəˈstelə/",
+      "pos": "adj.",
+      "category": "topic",
+      "defEn": "existing, occurring or travelling in the space between stars",
+      "defZh": "星际的",
+      "exampleEn": "This was an interstellar object—the first ever seen.",
+      "examplePage": "p. 9",
+      "expansion": "构词：inter-(之间) + stellar(恒星的)",
+      "imgUrl": "./media/vocab-imgs/w01_interstellar.png",
+      "audioSlug": "interstellar"
+    },
+    {
+      "id": "w01:alien",
+      "word": "alien",
+      "ipa": "/ˈeɪliən/",
+      "pos": "adj.",
+      "category": "topic",
+      "defEn": "originating on a planet or world other than Earth",
+      "defZh": "外星的",
+      "exampleEn": "“‘Oumuamua could be a piece of alien technology,” says Professor Abraham Loeb from Harvard University.",
+      "examplePage": "p. 9",
+      "expansion": "也可作名词“外星人”",
+      "imgUrl": "./media/vocab-imgs/w01_alien.png",
+      "audioSlug": "alien"
+    }
+  ],
+  "extraWordAudio": [
+    "passed",
+    "past",
+    "spaceship",
+    "cucumber",
+    "direction",
+    "increased",
+    "Harvard University"
+  ],
+  "day1": {
+    "podcast": {
+      "titleZh": "太空奇遇：一颗长得像黄瓜的星际访客！",
+      "audioUrl": "./media/podcast/w01_podcast.mp3",
+      "duration": 72.91,
+      "turns": [
+        {
+          "speaker": "Mia",
+          "en": "Hey everyone! Imagine you are looking through a giant telescope in Hawaii on a starry night.",
+          "zh": "嗨，大家好！想象一下，在一个星光灿烂的夜晚，你正通过夏威夷的一台巨大望远镜仰望星空。",
+          "start": 0.0,
+          "end": 7.13
+        },
+        {
+          "speaker": "Leo",
+          "en": "Ooh, sounds exciting! What do I see?",
+          "zh": "哇，听起来好刺激！我看到了什么？",
+          "start": 7.41,
+          "end": 10.46
+        },
+        {
+          "speaker": "Mia",
+          "en": "Suddenly, something weird zooms past the sun. It is long and thin—almost like a giant cucumber!",
+          "zh": "突然，一个怪东西飞快掠过太阳！它又长又细——简直像一根巨大的黄瓜！",
+          "start": 10.74,
+          "end": 18.54
+        },
+        {
+          "speaker": "Leo",
+          "en": "A space cucumber? No way! Was it just a normal asteroid?",
+          "zh": "太空黄瓜？不会吧！它只是一颗普通的小行星吗？",
+          "start": 18.82,
+          "end": 23.43
+        },
+        {
+          "speaker": "Mia",
+          "en": "That is today’s big mystery! In 2017, astronomers found the first interstellar object ever seen. They named it ‘Oumuamua.",
+          "zh": "这就是今天的超级谜题！2017 年，天文学家发现了人类见过的第一个星际物体，他们给它取名叫做‘Oumuamua（奥陌陌）。",
+          "start": 23.71,
+          "end": 34.97
+        },
+        {
+          "speaker": "Leo",
+          "en": "Wait—what does ‘Oumuamua even mean?",
+          "zh": "等等——‘Oumuamua 到底是什么意思呀？",
+          "start": 35.25,
+          "end": 38.06
+        },
+        {
+          "speaker": "Mia",
+          "en": "It is Hawaiian for “visitor from afar.” And here is the coolest clue: after it passed the sun, its speed actually increased!",
+          "zh": "它在夏威夷语里是“远方来的访客”。最酷的线索是：它经过太阳后，速度竟然变快了！",
+          "start": 38.34,
+          "end": 47.46
+        },
+        {
+          "speaker": "Leo",
+          "en": "Whoa! Wait… could it be a spaceship from another star system? Or just a strangely shaped rock?",
+          "zh": "哇塞！等等……它会是来自另一个恒星系的宇宙飞船吗？还是只是一块形状奇特的石头？",
+          "start": 47.74,
+          "end": 54.03
+        },
+        {
+          "speaker": "Mia",
+          "en": "One Harvard professor says we should consider all possibilities—even alien technology! Let’s read the article together to check the clues.",
+          "zh": "一位哈佛大学教授说我们应该考虑所有可能性——甚至包括外星科技！让我们一起读课文来找找线索吧。",
+          "start": 54.31,
+          "end": 64.25
+        },
+        {
+          "speaker": "Leo",
+          "en": "Our mission today: learn what scientists noticed, what they think it is, and why it is still a mystery. Ready? Let’s explore!",
+          "zh": "我们今天的任务：弄清科学家观察到了什么、他们有什么猜想，以及为什么它至今仍是个谜。准备好了吗？出发探索吧！",
+          "start": 64.53,
+          "end": 72.91
+        }
+      ]
+    },
+    "video": {
+      "titleEn": "Unit 1 Video: Moon Mystery (Europa)",
+      "titleZh": "国家地理探索视频：木卫二的冰下秘密",
+      "videoUrl": "./media/video/u01_moon_mystery.mp4",
+      "posterImg": "./media/lesson-imgs/u01_europa_photo.jpg",
+      "duration": 127.23,
+      "vttBi": "./media/subtitles/u01_moon_mystery.bi.vtt",
+      "vttEn": "./media/subtitles/u01_moon_mystery.en.vtt",
+      "vttZh": "./media/subtitles/u01_moon_mystery.zh.vtt",
+      "cues": [
+        {
+          "id": "V1",
+          "en": "Jupiter is the largest planet in the solar system.",
+          "zh": "木星是太阳系中最大的行星。",
+          "start": 1.12,
+          "end": 5.22
+        },
+        {
+          "id": "V2",
+          "en": "It is so big that 1,300 Earths could fit inside it.",
+          "zh": "它大到里面能装下 1,300 个地球。",
+          "start": 6.3,
+          "end": 12.02
+        },
+        {
+          "id": "V3",
+          "en": "Due to its size, it also has a huge number of moons.",
+          "zh": "正因为体积庞大，它也拥有数量惊人的卫星。",
+          "start": 12.56,
+          "end": 16.84
+        },
+        {
+          "id": "V4",
+          "en": "So far, 79 have been discovered, but there could be more.",
+          "zh": "到目前为止，科学家已发现了 79 颗，可能还有更多。",
+          "start": 17.84,
+          "end": 22.6
+        },
+        {
+          "id": "V5",
+          "en": "Of those 79, one moon is especially interesting to scientists—Europa.",
+          "zh": "在这 79 颗卫星中，有一颗对科学家来说尤其迷人——欧罗巴（木卫二）。",
+          "start": 23.08,
+          "end": 30.18
+        },
+        {
+          "id": "V6",
+          "en": "It is thought that this mysterious moon might be home to other forms of life.",
+          "zh": "人们认为，这颗神秘的卫星上可能存在着其他形式的生命。",
+          "start": 31.48,
+          "end": 36.84
+        },
+        {
+          "id": "V7",
+          "en": "Astronomers have known about Europa for a long time.",
+          "zh": "天文学家很早就知道木卫二的存在了。",
+          "start": 41.72,
+          "end": 45.6
+        },
+        {
+          "id": "V8",
+          "en": "It was discovered in 1610 by Galileo Galilei.",
+          "zh": "它是在 1610 年由科学家伽利略发现的。",
+          "start": 46.24,
+          "end": 51.36
+        },
+        {
+          "id": "V9",
+          "en": "However, scientists still do not know much about it.",
+          "zh": "然而，科学家们对它仍然了解不多。",
+          "start": 51.36,
+          "end": 55.86
+        },
+        {
+          "id": "V10",
+          "en": "Europa is slightly smaller than Earth’s moon, but it looks very different.",
+          "zh": "木卫二比地球的月球略小一点，但它的外表却大不相同。",
+          "start": 56.7,
+          "end": 62.2
+        },
+        {
+          "id": "V11",
+          "en": "Europa’s surface is covered in ice.",
+          "zh": "木卫二的表面覆盖着厚厚的冰层。",
+          "start": 63.02,
+          "end": 65.56
+        },
+        {
+          "id": "V12",
+          "en": "Long lines across the moon show where the ice has cracked.",
+          "zh": "横跨卫星表面的一条条长线，显示了冰层裂开的地方。",
+          "start": 66.46,
+          "end": 70.36
+        },
+        {
+          "id": "V13",
+          "en": "It is thought that beneath the ice is a salty, water ocean, and it is here that scientists think there might be life.",
+          "zh": "人们认为冰层之下藏着一片咸水海洋，而科学家猜测生命就可能存在于这里。",
+          "start": 71.6,
+          "end": 79.68
+        },
+        {
+          "id": "V14",
+          "en": "Water is known to be an important ingredient for life to exist.",
+          "zh": "众所周知，水是生命得以存在的重要条件。",
+          "start": 80.44,
+          "end": 84.88
+        },
+        {
+          "id": "V15",
+          "en": "The ocean water on Europa would be very cold, but scientists have found life in similar conditions on Earth.",
+          "zh": "木卫二的海水会非常寒冷，但科学家已经在地球的类似环境中发现过生命。",
+          "start": 85.82,
+          "end": 93.56
+        },
+        {
+          "id": "V16",
+          "en": "Future missions to Europa are being planned.",
+          "zh": "前往木卫二的未来探测任务正在筹划之中。",
+          "start": 94.42,
+          "end": 97.1
+        },
+        {
+          "id": "V17",
+          "en": "Many scientists would like to send a robot to the moon’s surface.",
+          "zh": "许多科学家希望派一台机器人登上这颗卫星的表面。",
+          "start": 98.5,
+          "end": 102.46
+        },
+        {
+          "id": "V18",
+          "en": "Once there, a robot could drill through the ice, perhaps even deep enough to reach the ocean below.",
+          "zh": "到了那里，机器人可以钻开冰层，甚至可能钻得足够深，抵达下方的海洋。",
+          "start": 103.98,
+          "end": 111.98
+        },
+        {
+          "id": "V19",
+          "en": "But for now, the icy moon’s secrets remain a mystery.",
+          "zh": "但就目前而言，这颗冰封卫星的秘密依然是个未解之谜。",
+          "start": 118.8,
+          "end": 123.28
+        }
+      ],
+      "preVocab": [
+        {
+          "word": "exist",
+          "defEn": "to stay alive or be real",
+          "defZh": "存在；生存"
+        },
+        {
+          "word": "surface",
+          "defEn": "the outside or top part of something",
+          "defZh": "表面"
+        },
+        {
+          "word": "conditions",
+          "defEn": "things like temperature or weather of a place",
+          "defZh": "（温度、天气等）环境条件"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "v1",
+          "type": "mcq",
+          "prompt": "Why do scientists believe Europa is a good place to look for life?",
+          "options": [
+            "a. It may have an ocean beneath its surface.",
+            "b. Its surface temperature is similar to Earth’s.",
+            "c. It is a similar size to Earth’s moon."
+          ],
+          "answer": "a",
+          "explanationZh": "视频提到冰层下方可能藏着咸水海洋，而水是生命存在的重要条件。"
+        },
+        {
+          "id": "v2",
+          "type": "blank",
+          "prompt": "Europa was discovered by Galileo in ___.",
+          "answer": "1610",
+          "explanationZh": "视频原句：It was discovered in 1610 by Galileo Galilei."
+        },
+        {
+          "id": "v3",
+          "type": "blank",
+          "prompt": "Europa is slightly smaller than ___.",
+          "answer": "Earth’s moon",
+          "explanationZh": "视频原句：Europa is slightly smaller than Earth’s moon."
+        },
+        {
+          "id": "v4",
+          "type": "blank",
+          "prompt": "Europa’s surface is covered in ___.",
+          "answer": "ice",
+          "explanationZh": "视频原句：Europa’s surface is covered in ice."
+        },
+        {
+          "id": "v5",
+          "type": "blank",
+          "prompt": "Future missions may send a ___ to Europa.",
+          "answer": "robot",
+          "explanationZh": "视频原句：Many scientists would like to send a robot to the moon’s surface."
+        }
+      ]
+    }
+  },
+  "day2": {
+    "paragraphs": [
+      {
+        "para": "A",
+        "headingZh": "神秘物体的初次发现",
+        "mainIdeaZh": "2017 年 10 月，夏威夷天文学家发现了人类史上首个形状细长、速度奇特的星际物体。",
+        "topicSentenceNoteZh": "A1—A2 引出发现；A3—A5 描述外形与速度的异常；A6 总结其“首个星际物体”的特殊身份。",
+        "sentences": [
+          {
+            "id": "A1",
+            "para": "A",
+            "en": "In October 2017, astronomers in Hawaii saw something surprising.",
+            "zh": "2017 年 10 月，夏威夷的天文学家看到了一件令人惊讶的事。",
+            "start": 16.48,
+            "end": 22.32,
+            "syntaxAnalysisZh": "In October 2017（时间状语）；astronomers in Hawaii（主语，in Hawaii 作后置定语）；saw（谓语，过去式）；something surprising（宾语，形容词 surprising 后置修饰不定代词 something）。",
+            "roleZh": "交代发现的时间、地点与人物，用 surprising 制造悬念，引出全文。"
+          },
+          {
+            "id": "A2",
+            "para": "A",
+            "en": "A strange object was moving through the solar system.",
+            "zh": "一个奇怪的物体正在穿越太阳系。",
+            "start": 23.44,
+            "end": 26.66,
+            "syntaxAnalysisZh": "A strange object（主语）；was moving（谓语，过去进行时，描绘当时正在发生的动态）；through the solar system（地点状语）。",
+            "roleZh": "具体说明“令人惊讶的事”是什么，引入核心主角 strange object。"
+          },
+          {
+            "id": "A3",
+            "para": "A",
+            "en": "They had seen many asteroids before, but this was something different.",
+            "zh": "他们以前见过很多小行星，但这个却不一样。",
+            "start": 26.66,
+            "end": 32.62,
+            "syntaxAnalysisZh": "并列句：前半句 They（主语）had seen（过去完成时，表示在 2017 年发现之前）many asteroids（宾语）before（时间状语）；but（转折连词）；后半句 this（主语）was（系动词）something different（表语，different 后置修饰 something）。",
+            "roleZh": "通过与普通小行星对比，突出它的独特性。"
+          },
+          {
+            "id": "A4",
+            "para": "A",
+            "en": "It was long and thin—like a cucumber.",
+            "zh": "它又长又细——就像一根黄瓜。",
+            "start": 33.5,
+            "end": 36.54,
+            "syntaxAnalysisZh": "It（主语，指代该物体）；was（系动词）；long and thin（并列表语）；like a cucumber（介词短语作补充比喻，破折号增强画面感）。",
+            "roleZh": "用生活中常见的“黄瓜”作比喻，让小学生瞬间想象出它的奇特外形。"
+          },
+          {
+            "id": "A5",
+            "para": "A",
+            "en": "The object’s speed and direction also showed something surprising.",
+            "zh": "这个物体的速度和方向也显示出令人惊讶之处。",
+            "start": 37.76,
+            "end": 42.16,
+            "syntaxAnalysisZh": "The object’s speed and direction（并列主语）；also（副词，表示递进补充）；showed（谓语）；something surprising（宾语）。",
+            "roleZh": "从外形特征转向运动特征（速度与方向），为下文的“星际物体”结论做铺垫。"
+          },
+          {
+            "id": "A6",
+            "para": "A",
+            "en": "This was an interstellar object—the first ever seen.",
+            "zh": "这是一个星际物体——有史以来发现的第一个。",
+            "start": 43.38,
+            "end": 47.86,
+            "syntaxAnalysisZh": "This（主语）；was（系动词）；an interstellar object（表语）；the first ever seen（同位语补充说明，相当于 the first one that was ever seen，过去分词 seen 作后置定语）。",
+            "roleZh": "本段总结句，点出发现的重大科学意义。"
+          }
+        ]
+      },
+      {
+        "para": "B",
+        "headingZh": "命名由来与两种解释",
+        "mainIdeaZh": "这个物体被命名为‘Oumuamua，普通观点认为它是岩石，但掠过太阳后的加速现象引发了新理论。",
+        "topicSentenceNoteZh": "B1—B2 介绍名字与未知性；B3—B4 提出常规“岩石假说”；B5—B6 用 However 转折引出异常加速和新理论。",
+        "sentences": [
+          {
+            "id": "B1",
+            "para": "B",
+            "en": "The object was named ‘Oumuamua—Hawaiian for “visitor from afar.”",
+            "zh": "这个物体被命名为‘Oumuamua——在夏威夷语中意为“远方来的访客”。",
+            "start": 48.7,
+            "end": 54.48,
+            "syntaxAnalysisZh": "The object（主语）；was named（被动语态谓语）；‘Oumuamua（主语补足语）；Hawaiian for “visitor from afar”（破折号后解释该名字在夏威夷语中的含义）。",
+            "roleZh": "正式给出物体的名称及其浪漫含义，紧扣文章标题 A Mysterious Visitor。"
+          },
+          {
+            "id": "B2",
+            "para": "B",
+            "en": "Nobody is sure exactly what it is.",
+            "zh": "没有人确切地知道它究竟是什么。",
+            "start": 55.1,
+            "end": 58.2,
+            "syntaxAnalysisZh": "Nobody（主语）；is（系动词）；sure（表语）；exactly what it is（宾语从句，作 sure 的宾语，what 作从句表语，注意陈述语序）。",
+            "roleZh": "强调神秘感，自然引出后面的不同猜测。"
+          },
+          {
+            "id": "B3",
+            "para": "B",
+            "en": "The simplest idea is that ‘Oumuamua is a strangely shaped piece of rock.",
+            "zh": "最简单的想法是：‘Oumuamua 是一块形状奇怪的岩石。",
+            "start": 58.76,
+            "end": 64.2,
+            "syntaxAnalysisZh": "The simplest idea（主语）；is（系动词）；that ‘Oumuamua is a strangely shaped piece of rock（that 引导的表语从句，strangely shaped 为副词+过去分词构成的复合形容词修饰 piece）。",
+            "roleZh": "首先呈现科学家中最常见、最朴素的假设。"
+          },
+          {
+            "id": "B4",
+            "para": "B",
+            "en": "Perhaps it was knocked out of a far-off star system.",
+            "zh": "也许它是从遥远的恒星系中被撞出来的。",
+            "start": 65.04,
+            "end": 68.52,
+            "syntaxAnalysisZh": "Perhaps（副词，表推测语气）；it（主语）；was knocked out of（被动语态短语动词）；a far-off star system（地点宾语）。",
+            "roleZh": "用 perhaps 推测“如果是岩石，它可能从哪里来”。"
+          },
+          {
+            "id": "B5",
+            "para": "B",
+            "en": "However, astronomers saw that its speed increased after passing the sun.",
+            "zh": "然而，天文学家看到它在经过太阳后速度加快了。",
+            "start": 69.52,
+            "end": 75.5,
+            "syntaxAnalysisZh": "However（转折副词）；astronomers（主语）；saw（谓语）；that its speed increased after passing the sun（that 引导的宾语从句；after passing the sun 为时间状语，passing 是动名词）。",
+            "roleZh": "抛出关键异常证据！普通石头经过太阳后通常不会无故加速，为下段外星飞船假说埋下伏笔。"
+          },
+          {
+            "id": "B6",
+            "para": "B",
+            "en": "Some scientists therefore suggest a different theory.",
+            "zh": "因此，一些科学家提出了一种不同的理论。",
+            "start": 76.4,
+            "end": 80.22,
+            "syntaxAnalysisZh": "Some scientists（主语）；therefore（副词，表因果“因此”）；suggest（谓语）；a different theory（宾语）。",
+            "roleZh": "承上启下，引出 C 段哈佛教授的新理论。"
+          }
+        ]
+      },
+      {
+        "para": "C",
+        "headingZh": "哈佛教授的大胆猜想",
+        "mainIdeaZh": "哈佛大学阿维·勒布教授提出‘Oumuamua 可能是外星科技（如探索太阳系的宇宙飞船）。",
+        "topicSentenceNoteZh": "C1 直接引用核心观点；C2—C3 说明该观点能解释哪些现象；C4 总结其开放严谨的科学态度。",
+        "sentences": [
+          {
+            "id": "C1",
+            "para": "C",
+            "en": "“‘Oumuamua could be a piece of alien technology,” says Professor Abraham Loeb from Harvard University.",
+            "zh": "“‘Oumuamua 可能是外星科技的一部分，”哈佛大学的阿布拉罕·勒布教授说道。",
+            "start": 81.53,
+            "end": 88.26,
+            "syntaxAnalysisZh": "倒装引语结构：“‘Oumuamua could be a piece of alien technology”（直接引语，could 表示可能性较弱的推测）；says（谓语）；Professor Abraham Loeb from Harvard University（后置主语）。",
+            "roleZh": "引用权威大学教授的原话，增强新理论的可信度，同时用 could 体现严谨的推测语气。"
+          },
+          {
+            "id": "C2",
+            "para": "C",
+            "en": "Loeb believes this could explain the object’s long, thin shape, and also its change in speed.",
+            "zh": "勒布认为，这可以解释该物体细长的形状，也能解释它的速度变化。",
+            "start": 89.05,
+            "end": 96.04,
+            "syntaxAnalysisZh": "Loeb（主语）；believes（谓语）；this could explain...（省略 that 的宾语从句；explain 后接两个并列宾语：the object’s long, thin shape 与 its change in speed）。",
+            "roleZh": "给出支撑“外星飞船猜想”的两大理由——呼应 A 段外形和 B 段加速线索！"
+          },
+          {
+            "id": "C3",
+            "para": "C",
+            "en": "Maybe ‘Oumuamua was a spaceship that came to explore our solar system.",
+            "zh": "也许‘Oumuamua 是一艘前来探索我们太阳系的宇宙飞船。",
+            "start": 97.04,
+            "end": 102.72,
+            "syntaxAnalysisZh": "Maybe（副词，表推测）；‘Oumuamua（主语）；was（系动词）；a spaceship（表语）；that came to explore our solar system（that 引导的定语从句，修饰 spaceship；to explore 表目的）。",
+            "roleZh": "进一步具象化“外星科技”，用孩子熟悉的 spaceship 激发想象。"
+          },
+          {
+            "id": "C4",
+            "para": "C",
+            "en": "“All possibilities should be considered,” says Loeb.",
+            "zh": "“所有的可能性都应该被考虑到，”勒布说。",
+            "start": 103.52,
+            "end": 107.2,
+            "syntaxAnalysisZh": "直接引语：“All possibilities（主语）should be considered（情态动词 + 被动语态谓语）”；says Loeb（引述部分）。",
+            "roleZh": "总结勒布的科学态度——在真相未明前保持开放思考。"
+          }
+        ]
+      },
+      {
+        "para": "D",
+        "headingZh": "远去的背影与未解之谜",
+        "mainIdeaZh": "人类再也看不到‘Oumuamua 了，但科学家仍在研究已有数据，它很可能长期保持神秘。",
+        "topicSentenceNoteZh": "D1 交代现状（看不见了）；D2 说明科研并未停止；D3—D4 呼应开头并给出审慎结论。",
+        "sentences": [
+          {
+            "id": "D1",
+            "para": "D",
+            "en": "‘Oumuamua can no longer be seen from Earth.",
+            "zh": "从地球上已经再也看不到‘Oumuamua 了。",
+            "start": 108.79,
+            "end": 111.46,
+            "syntaxAnalysisZh": "‘Oumuamua（主语）；can no longer be seen（情态动词 + 否定短语 no longer + 被动语态）；from Earth（地点状语）。",
+            "roleZh": "交代物体已经远离地球、无法继续直接观测的现实。"
+          },
+          {
+            "id": "D2",
+            "para": "D",
+            "en": "But astronomers continue to study the information they got from it.",
+            "zh": "但是天文学家们继续研究他们从它那里获得的信息。",
+            "start": 112.28,
+            "end": 116.28,
+            "syntaxAnalysisZh": "But（转折连词）；astronomers（主语）；continue to study（谓语，continue to do 继续做某事）；the information（宾语）；[that] they got from it（省略关系代词的定语从句，修饰 information）。",
+            "roleZh": "表明探索并未中止，科学家依靠已有数据继续追寻答案。"
+          },
+          {
+            "id": "D3",
+            "para": "D",
+            "en": "It is still not clear if the object was a large rock, or something else altogether.",
+            "zh": "目前仍不清楚这个物体是一块大岩石，还是完全不同的其他东西。",
+            "start": 116.88,
+            "end": 122.64,
+            "syntaxAnalysisZh": "It（形式主语）；is still not clear（系表结构）；if the object was a large rock, or something else altogether（if 引导的主语从句，表示“是否……”）。",
+            "roleZh": "公平客观地回到两种可能之间，不仓促下定论。"
+          },
+          {
+            "id": "D4",
+            "para": "D",
+            "en": "‘Oumuamua will likely be a mystery for many years to come.",
+            "zh": "在未来的许多年里，‘Oumuamua 很可能仍将是一个谜。",
+            "start": 124.17,
+            "end": 128.28,
+            "syntaxAnalysisZh": "‘Oumuamua（主语）；will likely be（谓语，一般将来时 + 副词 likely）；a mystery（表语）；for many years to come（时间状语）。",
+            "roleZh": "点题收尾，呼应单元主题 Mysteries，留给读者无限想象。"
+          }
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "num": "1",
+        "en": "interstellar: If an object is described as interstellar, it has traveled between different stars.",
+        "zh": "星际的：如果某个物体被称为星际物体，说明它曾在不同的恒星之间穿行。"
+      }
+    ],
+    "mindMap": {
+      "rootEn": "A Mysterious Visitor (‘Oumuamua)",
+      "rootZh": "神秘访客（奥陌陌）",
+      "branches": [
+        {
+          "id": "b1",
+          "en": "Discovery (Oct 2017)",
+          "zh": "初次发现（2017年10月）",
+          "color": "#5B8FB9",
+          "items": [
+            {
+              "en": "astronomers in Hawaii saw it",
+              "zh": "夏威夷天文学家发现"
+            },
+            {
+              "en": "long and thin—like a cucumber",
+              "zh": "细长外形，像黄瓜"
+            },
+            {
+              "en": "first interstellar object ever seen",
+              "zh": "首个被发现的星际物体"
+            },
+            {
+              "en": "means “visitor from afar” in Hawaiian",
+              "zh": "夏威夷语意为“远方访客”"
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "en": "Two Possible Theories",
+          "zh": "两种可能解释",
+          "color": "#6BA292",
+          "items": [
+            {
+              "en": "Theory 1: A strange rock",
+              "zh": "理论1：奇形岩石",
+              "children": [
+                {
+                  "en": "knocked out of a far-off star system",
+                  "zh": "可能从遥远恒星系被撞出"
+                }
+              ]
+            },
+            {
+              "en": "Theory 2: Alien technology (Loeb)",
+              "zh": "理论2：外星科技（勒布）",
+              "children": [
+                {
+                  "en": "explains long shape & speed increase",
+                  "zh": "解释细长形状与加速现象"
+                },
+                {
+                  "en": "maybe a spaceship exploring our solar system",
+                  "zh": "或是前来探索的宇宙飞船"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "en": "Current Status",
+          "zh": "目前状况",
+          "color": "#A67C9B",
+          "items": [
+            {
+              "en": "no longer seen from Earth",
+              "zh": "从地球上已再也看不见"
+            },
+            {
+              "en": "scientists keep studying collected data",
+              "zh": "继续研究已有观测数据"
+            },
+            {
+              "en": "still likely a mystery for years to come",
+              "zh": "未来多年仍可能是个谜"
+            }
+          ]
+        }
+      ]
+    },
+    "vocabBuildingNote": {
+      "title": "易混词：past vs. passed",
+      "summaryZh": "passed 是动词 pass 的过去式/过去分词（表示“经过”这一动作）；past 常用作介词/副词（表示“从……旁边走过”）或形容词/名词（“过去的”）。",
+      "examples": [
+        {
+          "en": "Scientists saw a large asteroid moving past Earth.",
+          "zh": "moving past：从地球旁掠过（介词）"
+        },
+        {
+          "en": "‘Oumuamua reached its top speed as it passed the sun.",
+          "zh": "as it passed：当它经过太阳时（动词过去式）"
+        }
+      ]
+    }
+  },
+  "day3": {
+    "vocabQuiz": {
+      "contextMcqs": [
+        {
+          "id": "vq1",
+          "phrase": "It was long and thin—like a cucumber.",
+          "target": "thin",
+          "promptSuffixZh": "中的 thin 是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "宽阔厚实的"
+            },
+            {
+              "key": "B",
+              "text": "细长的、薄的"
+            },
+            {
+              "key": "C",
+              "text": "闪闪发光的"
+            },
+            {
+              "key": "D",
+              "text": "遥远的"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "文中描述物体外形 long and thin（又长又细），反义词是 thick。",
+          "vocabId": "w01:thin"
+        },
+        {
+          "id": "vq2",
+          "phrase": "after passing the sun",
+          "target": "passing",
+          "promptSuffixZh": "中的 pass 在这里的意思是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "通过考试"
+            },
+            {
+              "key": "B",
+              "text": "递给别人"
+            },
+            {
+              "key": "C",
+              "text": "经过、飞越"
+            },
+            {
+              "key": "D",
+              "text": "时间流逝"
+            }
+          ],
+          "answer": "C",
+          "trapNoteZh": "熟词僻义陷阱！pass 有“及格、递给、经过”等多种意思，这里跟在 the sun 前表示“从太阳旁飞越经过”。",
+          "vocabId": "w01:pass"
+        },
+        {
+          "id": "vq3",
+          "phrase": "All possibilities should be considered.",
+          "target": "considered",
+          "promptSuffixZh": "中的 considered 指：",
+          "options": [
+            {
+              "key": "A",
+              "text": "被仔细考虑"
+            },
+            {
+              "key": "B",
+              "text": "被完全忽略"
+            },
+            {
+              "key": "C",
+              "text": "被写成故事"
+            },
+            {
+              "key": "D",
+              "text": "被快速忘记"
+            }
+          ],
+          "answer": "A",
+          "trapNoteZh": "consider 意为“仔细思考、考虑”，被动语态 should be considered 表示“应该被认真考量”。",
+          "vocabId": "w01:consider"
+        },
+        {
+          "id": "vq4",
+          "phrase": "‘Oumuamua can no longer be seen from Earth.",
+          "target": "no longer",
+          "promptSuffixZh": "中的 no longer 表示：",
+          "options": [
+            {
+              "key": "A",
+              "text": "长度不够长"
+            },
+            {
+              "key": "B",
+              "text": "不再"
+            },
+            {
+              "key": "C",
+              "text": "越来越长"
+            },
+            {
+              "key": "D",
+              "text": "很久以前"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "固定搭配陷阱！别被 longer（更长）骗到，no longer 是“不再（= not ... any more）”。",
+          "vocabId": "w01:no longer"
+        },
+        {
+          "id": "vq5",
+          "phrase": "Perhaps it was knocked out of a far-off star system.",
+          "target": "knocked out of",
+          "promptSuffixZh": "中的 knock out of 是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "敲门进去"
+            },
+            {
+              "key": "B",
+              "text": "被撞出、脱离"
+            },
+            {
+              "key": "C",
+              "text": "仔细检查"
+            },
+            {
+              "key": "D",
+              "text": "停下来休息"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "别误解为 knock on the door（敲门）！knock out of 指“受到撞击而脱离原来的地方”。",
+          "vocabId": "w01:knock out of"
+        },
+        {
+          "id": "vq6",
+          "phrase": "a mystery for many years to come",
+          "target": "for many years to come",
+          "promptSuffixZh": "表示：",
+          "options": [
+            {
+              "key": "A",
+              "text": "很多年以前"
+            },
+            {
+              "key": "B",
+              "text": "在未来的许多年里"
+            },
+            {
+              "key": "C",
+              "text": "只持续一年"
+            },
+            {
+              "key": "D",
+              "text": "马上就要到来"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "固定短语 for years to come 指“在未来的许多年里”，表示延续到将来。",
+          "vocabId": "w01:for years to come"
+        }
+      ],
+      "matchPairs": [
+        {
+          "left": "move at high speed",
+          "right": "you go very fast",
+          "vocabId": "w01:speed"
+        },
+        {
+          "left": "knock something",
+          "right": "you hit it",
+          "vocabId": "w01:knock"
+        },
+        {
+          "left": "pass a place",
+          "right": "you do not stop there",
+          "vocabId": "w01:pass"
+        },
+        {
+          "left": "explore a place",
+          "right": "you learn more about it",
+          "vocabId": "w01:explore"
+        }
+      ],
+      "textbookCloze": {
+        "title": "Crop Circles（麦田怪圈）— 教材原版词汇练习",
+        "passageEn": "A farmer wakes up to find something very strange. Someone, or maybe something, has made unusual shapes in his field by pushing down his crops. Some people think aliens make crop circles with advanced technology, while others believe simple wooden boards make thick or thin lines just for fun.",
+        "items": [
+          {
+            "id": "tc1",
+            "prompt": "hard to understand or explain: ___",
+            "blanks": [
+              "strange"
+            ],
+            "wordBank": [
+              "strange",
+              "maybe",
+              "thin",
+              "technology"
+            ],
+            "explanationZh": "难以理解或解释 → strange（奇怪的）"
+          },
+          {
+            "id": "tc2",
+            "prompt": "perhaps; possibly: ___",
+            "blanks": [
+              "maybe"
+            ],
+            "wordBank": [
+              "strange",
+              "maybe",
+              "thin",
+              "technology"
+            ],
+            "explanationZh": "也许、可能 → maybe"
+          },
+          {
+            "id": "tc3",
+            "prompt": "not wide or thick: ___",
+            "blanks": [
+              "thin"
+            ],
+            "wordBank": [
+              "strange",
+              "maybe",
+              "thin",
+              "technology"
+            ],
+            "explanationZh": "不宽不厚 → thin（细的/薄的）"
+          },
+          {
+            "id": "tc4",
+            "prompt": "the use of science and machines to do things: ___",
+            "blanks": [
+              "technology"
+            ],
+            "wordBank": [
+              "strange",
+              "maybe",
+              "thin",
+              "technology"
+            ],
+            "explanationZh": "科学和机器的应用 → technology（科技）"
+          }
+        ]
+      },
+      "wordUsage": {
+        "title": "易混词实战：past 还是 passed？",
+        "ruleZh": "口诀：前面没有动词、表示“从……旁边”选 past；句中需要一个表示“过去经过了”的谓语动词选 passed！",
+        "items": [
+          {
+            "id": "wu1",
+            "prompt": "Scientists saw a large asteroid moving ___ Earth.",
+            "options": [
+              {
+                "key": "past",
+                "text": "past"
+              },
+              {
+                "key": "passed",
+                "text": "passed"
+              }
+            ],
+            "answer": "past",
+            "explanationZh": "句中已有 moving，需要介词 past（从地球旁）。"
+          },
+          {
+            "id": "wu2",
+            "prompt": "I ___ by the supermarket on my way home, so I bought some bread.",
+            "options": [
+              {
+                "key": "past",
+                "text": "past"
+              },
+              {
+                "key": "passed",
+                "text": "passed"
+              }
+            ],
+            "answer": "passed",
+            "explanationZh": "此处缺谓语动词“路过”，用 passed。"
+          },
+          {
+            "id": "wu3",
+            "prompt": "My friend just walked ___ me and didn’t stop to chat.",
+            "options": [
+              {
+                "key": "past",
+                "text": "past"
+              },
+              {
+                "key": "passed",
+                "text": "passed"
+              }
+            ],
+            "answer": "past",
+            "explanationZh": "walked 已是动词，后面接介词 past 表示“走过我身边”。"
+          },
+          {
+            "id": "wu4",
+            "prompt": "‘Oumuamua reached its top speed as it ___ the sun.",
+            "options": [
+              {
+                "key": "past",
+                "text": "past"
+              },
+              {
+                "key": "passed",
+                "text": "passed"
+              }
+            ],
+            "answer": "passed",
+            "explanationZh": "as it ___ the sun 从句缺谓语动词，用过去式 passed。"
+          }
+        ]
+      }
+    },
+    "thinking": {
+      "skillName": "Fact vs. Speculation（事实 vs 推测）",
+      "skillTipZh": "科学家写科普文章时非常严谨！看到 could / maybe / perhaps / likely 通常是【推测】，有明确时间、数据或观测结果才是【事实】。",
+      "items": [
+        {
+          "id": "th1",
+          "kind": "fact_or_guess",
+          "statementEn": "In October 2017, astronomers in Hawaii saw a strange object.",
+          "statementZh": "2017年10月，夏威夷的天文学家看到了一个奇怪的物体。",
+          "options": [
+            {
+              "key": "fact",
+              "text": "Fact（已确认事实）"
+            },
+            {
+              "key": "guess",
+              "text": "Speculation（推测猜想）"
+            }
+          ],
+          "answer": "fact",
+          "cluePara": "A",
+          "explanationZh": "这是有明确时间（Oct 2017）、地点（Hawaii）和观测记录的客观事实。"
+        },
+        {
+          "id": "th2",
+          "kind": "fact_or_guess",
+          "statementEn": "Perhaps it was knocked out of a far-off star system.",
+          "statementZh": "也许它是从遥远的恒星系中被撞出来的。",
+          "options": [
+            {
+              "key": "fact",
+              "text": "Fact（已确认事实）"
+            },
+            {
+              "key": "guess",
+              "text": "Speculation（推测猜想）"
+            }
+          ],
+          "answer": "guess",
+          "cluePara": "B",
+          "explanationZh": "句首信号词 Perhaps（也许）明确告诉你这是一个合理推测。"
+        },
+        {
+          "id": "th3",
+          "kind": "fact_or_guess",
+          "statementEn": "‘Oumuamua could be a piece of alien technology.",
+          "statementZh": "‘Oumuamua 可能是外星科技的一部分。",
+          "options": [
+            {
+              "key": "fact",
+              "text": "Fact（已确认事实）"
+            },
+            {
+              "key": "guess",
+              "text": "Speculation（推测猜想）"
+            }
+          ],
+          "answer": "guess",
+          "cluePara": "C",
+          "explanationZh": "情态动词 could 表示“有可能但尚未证实”，属于科学假说/推测。"
+        },
+        {
+          "id": "th4",
+          "kind": "open",
+          "statementEn": "What extra information about ‘Oumuamua would be useful to help scientists solve the mystery?",
+          "statementZh": "（教材思辨题）科学家如果还能收集到哪些额外信息，就能更好地揭开‘Oumuamua 之谜？",
+          "explanationZh": "试着从“年龄、材质、表面痕迹、内部结构”四个方向想一想！",
+          "sampleAnswerEn": "It would be useful to know how old it is, what it is made of, and if there are any marks or metal parts on its surface."
+        }
+      ]
+    },
+    "grammar": {
+      "focusTitle": "被动语态入门 & 情态动词表推测",
+      "miniLessonZh": "课文大量使用了被动语态（be + 过去分词）来聚焦“物体本身发生了什么”：was named（被命名为）、was knocked out（被撞出）、should be considered（应该被考虑）、can no longer be seen（不再能被看见）。",
+      "questions": [
+        {
+          "id": "g1",
+          "prompt": "Choose the right verb form: The strange object ___ ‘Oumuamua by astronomers.",
+          "hintZh": "物体是被天文学家“命名”的，注意一般过去时的被动语态。",
+          "options": [
+            {
+              "key": "A",
+              "text": "named"
+            },
+            {
+              "key": "B",
+              "text": "was named"
+            },
+            {
+              "key": "C",
+              "text": "is naming"
+            }
+          ],
+          "answer": "B",
+          "explanationZh": "主语 object 是动作承受者，且发生在 2017 年，因此用 was named。"
+        },
+        {
+          "id": "g2",
+          "prompt": "“All possibilities should ___,” says Professor Loeb.",
+          "hintZh": "情态动词 should + 被动语态 be + 过去分词。",
+          "options": [
+            {
+              "key": "A",
+              "text": "consider"
+            },
+            {
+              "key": "B",
+              "text": "be considering"
+            },
+            {
+              "key": "C",
+              "text": "be considered"
+            }
+          ],
+          "answer": "C",
+          "explanationZh": "可能性应该“被”考虑：should be considered。"
+        },
+        {
+          "id": "g3",
+          "prompt": "Which sentence shows an action happening BEFORE another past action?",
+          "hintZh": "找一找课文 A3 里的“过去的过去”（had + 过去分词）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "They had seen many asteroids before."
+            },
+            {
+              "key": "B",
+              "text": "A strange object was moving through space."
+            },
+            {
+              "key": "C",
+              "text": "‘Oumuamua will likely be a mystery."
+            }
+          ],
+          "answer": "A",
+          "explanationZh": "had seen 是过去完成时，表示在 2017 年发现该物体“之前”就已经见过很多小行星。"
+        },
+        {
+          "id": "g4",
+          "prompt": "In paragraph A: “saw something surprising” — Why is ‘surprising’ AFTER ‘something’?",
+          "hintZh": "想想形容词修饰 something/anything/nothing 时的位置规律。",
+          "options": [
+            {
+              "key": "A",
+              "text": "形容词修饰不定代词时要放在后面"
+            },
+            {
+              "key": "B",
+              "text": "因为这是一个过去时的句子"
+            },
+            {
+              "key": "C",
+              "text": "因为 surprising 是名词"
+            }
+          ],
+          "answer": "A",
+          "explanationZh": "超实用考点！形容词修饰 something / anything / nothing 时总是后置，如 something different, something surprising。"
+        }
+      ]
+    },
+    "readingQuiz": {
+      "infoCards": [
+        {
+          "para": "A",
+          "sentenceWithBlanks": "In October 2017, ___ saw a strange object shaped like a ___.",
+          "blanks": [
+            "astronomers",
+            "cucumber"
+          ],
+          "hintZh": "回看 A1 和 A4：谁看到的？像什么蔬菜？"
+        },
+        {
+          "para": "B",
+          "sentenceWithBlanks": "It was named ‘Oumuamua, and its ___ increased after passing the ___.",
+          "blanks": [
+            "speed",
+            "sun"
+          ],
+          "hintZh": "回看 B5：经过哪里之后什么加快了？"
+        },
+        {
+          "para": "C",
+          "sentenceWithBlanks": "Professor Loeb says it could be a piece of alien ___, like a ___.",
+          "blanks": [
+            "technology",
+            "spaceship"
+          ],
+          "hintZh": "回看 C1 和 C3：什么科技？像什么飞行器？"
+        },
+        {
+          "para": "D",
+          "sentenceWithBlanks": "Today, it can no longer be seen from ___, so it remains a ___.",
+          "blanks": [
+            "Earth",
+            "mystery"
+          ],
+          "hintZh": "回看 D1 和 D4：从哪里看不见了？仍是什么？"
+        }
+      ],
+      "wordBank": [
+        "astronomers",
+        "cucumber",
+        "speed",
+        "sun",
+        "technology",
+        "spaceship",
+        "Earth",
+        "mystery"
+      ],
+      "mcqs": [
+        {
+          "id": "rc1",
+          "skillTag": "GIST",
+          "questionEn": "What is the reading mainly about?",
+          "options": [
+            {
+              "key": "a",
+              "text": "new technology to help scientists find asteroids"
+            },
+            {
+              "key": "b",
+              "text": "the largest asteroid ever seen by scientists"
+            },
+            {
+              "key": "c",
+              "text": "a mysterious object that passed by Earth"
+            }
+          ],
+          "answer": "c",
+          "cluePara": "A",
+          "clueZh": "读标题和 A—D 首句：全文围绕一个经过地球附近的神秘物体‘Oumuamua 展开。",
+          "explanationZh": "正确！a 只讲新技术，b 说“最大小行星”原文并未提及，c 精准概括全文主旨。"
+        },
+        {
+          "id": "rc2",
+          "skillTag": "DETAIL",
+          "questionEn": "What did scientists learn from studying ‘Oumuamua’s speed and direction?",
+          "options": [
+            {
+              "key": "a",
+              "text": "It came from another star system."
+            },
+            {
+              "key": "b",
+              "text": "It was possible it could hit the Earth."
+            },
+            {
+              "key": "c",
+              "text": "It was an asteroid."
+            }
+          ],
+          "answer": "a",
+          "cluePara": "A",
+          "clueZh": "定位 A5—A6：它的速度和方向说明它是人类首见的 interstellar object（来自其他恒星系的星际物体）。",
+          "explanationZh": "interstellar 的含义就是在恒星之间穿梭，说明它来自另一个恒星系。"
+        },
+        {
+          "id": "rc3",
+          "skillTag": "DETAIL",
+          "questionEn": "What is NOT given as a reason why ‘Oumuamua could be an alien spaceship?",
+          "options": [
+            {
+              "key": "a",
+              "text": "the object’s size and shape"
+            },
+            {
+              "key": "b",
+              "text": "the object’s change in speed"
+            },
+            {
+              "key": "c",
+              "text": "the object’s color"
+            }
+          ],
+          "answer": "c",
+          "cluePara": "C",
+          "clueZh": "注意题干大写 NOT！回到 C2 找勒布提到的两个理由，看哪个没出现。",
+          "explanationZh": "C2 提到了 long, thin shape 和 change in speed，全文从未提过它的颜色（color）！"
+        },
+        {
+          "id": "rc4",
+          "skillTag": "VOCABULARY",
+          "questionEn": "In paragraph C, what does considered mean?",
+          "options": [
+            {
+              "key": "a",
+              "text": "explained in detail"
+            },
+            {
+              "key": "b",
+              "text": "thought about carefully"
+            },
+            {
+              "key": "c",
+              "text": "chosen from a list"
+            }
+          ],
+          "answer": "b",
+          "cluePara": "C",
+          "clueZh": "代入 C4 原句：“All possibilities should be ___.”",
+          "explanationZh": "consider = think carefully about（仔细思考、考量）。"
+        },
+        {
+          "id": "rc5",
+          "skillTag": "INFERENCE",
+          "questionEn": "According to the infographic on page 10, when was ‘Oumuamua first seen from Earth?",
+          "options": [
+            {
+              "key": "a",
+              "text": "as it entered the inner solar system"
+            },
+            {
+              "key": "b",
+              "text": "just before it passed the sun"
+            },
+            {
+              "key": "c",
+              "text": "after it passed the sun"
+            }
+          ],
+          "answer": "c",
+          "cluePara": "A",
+          "clueZh": "点击“原文跟读”里第 10 页轨道信息图放大看：8 月进入内太阳系 → 9 月掠过太阳 → 10 月才从地球首次观测到！",
+          "explanationZh": "看信息图时间轴就能确认：是在它掠过太阳之后（after it passed the sun）才被发现的。"
+        }
+      ],
+      "skillDrill": {
+        "title": "Reading Skill: Scanning（寻读找信息）",
+        "tipZh": "寻读（Scanning）不用从头读到尾！眼睛像雷达一样快速扫找数字、大写专有名词和关键词。",
+        "items": [
+          {
+            "id": "sk1",
+            "prompt": "What was ‘Oumuamua’s top speed? (查看第 10 页信息图)",
+            "options": [
+              {
+                "key": "a",
+                "text": "315,800 km/h"
+              },
+              {
+                "key": "b",
+                "text": "33,000,000 km/h"
+              },
+              {
+                "key": "c",
+                "text": "201,700 km/h"
+              }
+            ],
+            "answer": "a",
+            "explanationZh": "信息图明确标注最高时速为 315,800 km/h！"
+          },
+          {
+            "id": "sk2",
+            "prompt": "How far was ‘Oumuamua from Earth when it was first seen?",
+            "options": [
+              {
+                "key": "a",
+                "text": "33,000,000 km"
+              },
+              {
+                "key": "b",
+                "text": "315,800 km"
+              },
+              {
+                "key": "c",
+                "text": "1,300 km"
+              }
+            ],
+            "answer": "a",
+            "explanationZh": "信息图标注首次观测时距地球 33,000,000 km。"
+          },
+          {
+            "id": "sk3",
+            "prompt": "Where does Professor Abraham Loeb work?",
+            "options": [
+              {
+                "key": "a",
+                "text": "Haleakala Observatory"
+              },
+              {
+                "key": "b",
+                "text": "Harvard University"
+              },
+              {
+                "key": "c",
+                "text": "Atlantic Center"
+              }
+            ],
+            "answer": "b",
+            "explanationZh": "寻读大写专有名词：Paragraph C — from Harvard University。"
+          }
+        ]
+      }
+    }
+  },
+  "day4": {
+    "oral": {
+      "arcPromptZh": "按“神秘发现 → 奇特特征 → 岩石假说 → 外星科技猜想 → 仍是个谜”的顺序复述！",
+      "hedgingTipZh": "小提醒：科学还没下定论，记得用 maybe / perhaps / could 表达“推测”哦！",
+      "quadrants": [
+        {
+          "id": "q1",
+          "pillColor": "#3B82F6",
+          "bgColor": "#EFF6FF",
+          "titleEn": "A strange visitor in 2017",
+          "titleZh": "2017 年的神秘访客",
+          "emojiScene": "🔭🌌🥒",
+          "speechBubble": "“Whoa! It looks like a cucumber!”",
+          "bulletsEn": [
+            "Astronomers in Hawaii, Oct 2017",
+            "Long and thin—like a cucumber",
+            "Named ‘Oumuamua: “visitor from afar”"
+          ]
+        },
+        {
+          "id": "q2",
+          "pillColor": "#10B981",
+          "bgColor": "#ECFDF5",
+          "titleEn": "Theory 1: A space rock",
+          "titleZh": "猜想 1：星际岩石",
+          "emojiScene": "🪨💨⭐",
+          "bulletsEn": [
+            "Simplest idea: a strangely shaped rock",
+            "Perhaps knocked out of a far-off star system",
+            "Speed increased after passing the sun!"
+          ]
+        },
+        {
+          "id": "q3",
+          "pillColor": "#EC4899",
+          "bgColor": "#FDF2F8",
+          "titleEn": "Theory 2: Alien tech?",
+          "titleZh": "猜想 2：外星飞船？",
+          "emojiScene": "🛸👨‍🏫✨",
+          "speechBubble": "“All possibilities should be considered!”",
+          "bulletsEn": [
+            "Professor Loeb from Harvard University",
+            "Could explain shape & speed change",
+            "Maybe a spaceship exploring our solar system"
+          ]
+        },
+        {
+          "id": "q4",
+          "pillColor": "#8B5CF6",
+          "bgColor": "#F5F3FF",
+          "titleEn": "Still a mystery",
+          "titleZh": "至今仍是未解之谜",
+          "emojiScene": "🌍📊❓",
+          "bulletsEn": [
+            "Can no longer be seen from Earth",
+            "Scientists still study the data",
+            "Likely a mystery for years to come"
+          ]
+        }
+      ],
+      "modelText": "In October 2017, astronomers in Hawaii discovered a strange interstellar object. It was long and thin like a cucumber, so people named it ‘Oumuamua, which means “visitor from afar.” Nobody knows for sure what it is. Some scientists think it is simply a rock that was knocked out of a far-off star system. However, its speed increased after passing the sun. Therefore, Professor Abraham Loeb suggests it could be a piece of alien technology, maybe even a spaceship! Today, ‘Oumuamua can no longer be seen from Earth, so it will likely stay a mystery for many years to come.",
+      "modelZh": "2017 年 10 月，夏威夷的天文学家发现了一个奇怪的星际物体。它又长又细，像一根黄瓜，所以人们给它取名‘Oumuamua，意思是“远方来的访客”。没有人确定它到底是什么。一些科学家认为它只是一块从遥远恒星系被撞出来的岩石。然而，它经过太阳后速度变快了。因此，阿维·勒布教授提出它可能是外星科技，甚至可能是一艘宇宙飞船！如今，从地球上再也看不到‘Oumuamua 了，所以它在未来许多年里很可能仍是个谜。",
+      "modelAudioUrl": "./media/extra-audio/w01_oral_model.mp3",
+      "modelDuration": 40.1
+    },
+    "writing": {
+      "promptEn": "What do YOU think ‘Oumuamua was—a strange space rock or an alien spaceship? Write 50–80 words using clues from the passage!",
+      "promptZh": "你觉得‘Oumuamua 是一块奇怪的太空岩石，还是一艘外星飞船？用课文里的线索写 50–80 词说说你的理由！",
+      "targetWords": [
+        "strange",
+        "speed",
+        "theory",
+        "maybe",
+        "explore",
+        "mystery",
+        "consider"
+      ],
+      "brainstormPromptsZh": [
+        "开头表态：我更相信哪一种理论？（岩石派 / 飞船派 / 保持开放派）",
+        "给出 2 条来自课文的线索（细长外形、经过太阳后加速、来自另一恒星系）",
+        "结尾总结：为什么这个谜题这么有趣？记得用 might / could / likely。"
+      ],
+      "frames": [
+        {
+          "label": "开头表态",
+          "template": "In my opinion, ‘Oumuamua was most likely a ___ because..."
+        },
+        {
+          "label": "引用线索",
+          "template": "One interesting clue is its ___. Also, its speed ___ after passing the sun."
+        },
+        {
+          "label": "平衡观点",
+          "template": "Maybe it could be ___, so scientists should consider all possibilities."
+        },
+        {
+          "label": "精彩结尾",
+          "template": "Even though we can no longer see it, it is a fascinating mystery!"
+        }
+      ],
+      "modelEssayEn": "In my opinion, ‘Oumuamua was most likely a strange piece of rock, not a spaceship. First, space is huge and full of asteroids knocked out of far-off star systems. Even though its shape was long and thin like a cucumber, nature can create surprising shapes! However, Professor Loeb’s theory about alien technology is super fun to consider. Maybe one day better telescopes will help us explore the next interstellar visitor and solve the mystery.",
+      "modelEssayZh": "在我看来，‘Oumuamua 很可能是一块奇怪的岩石，而不是宇宙飞船。首先，宇宙非常广阔，充满了从遥远恒星系被撞出来的小行星。虽然它又长又细像根黄瓜，但大自然也能创造出令人惊讶的形状！不过，勒布教授关于外星科技的理论也非常值得思考。也许有一天，更强大的望远镜会帮助我们探索下一个星际访客，揭开这个谜团。",
+      "checklistZh": [
+        "有没有用上至少 3 个本课核心词（点亮单词泡泡 ✨）？",
+        "有没有用 maybe / could / likely 表现科学的严谨语气？",
+        "有没有检查句子首字母大写和句号？"
+      ]
+    },
+    "extensionReading": {
+      "titleEn": "A Second Visitor: Comet Borisov",
+      "titleZh": "第二位星际访客：鲍里索夫彗星",
+      "audioUrl": "./media/extra-audio/w01_extension.mp3",
+      "duration": 46.01,
+      "targetWords": [
+        "astronomer",
+        "interstellar",
+        "strange",
+        "explore",
+        "likely",
+        "mystery"
+      ],
+      "paragraphs": [
+        {
+          "en": "Two years after ‘Oumuamua surprised the world, astronomers spotted a second interstellar object! In August 2019, a scientist named Gennady Borisov found a strange bright comet moving fast toward our sun.",
+          "zh": "就在‘Oumuamua 震惊世界两年后，天文学家发现了第二个星际物体！2019 年 8 月，一位名叫根纳季·鲍里索夫的科学家发现了一颗奇怪而明亮的彗星，正飞快地朝我们的太阳飞来。"
+        },
+        {
+          "en": "Unlike ‘Oumuamua, Comet Borisov looked very much like comets from our own solar system. It had a long glowing tail made of gas and dust. This gave scientists a great chance to explore what chemicals exist around other far-off stars.",
+          "zh": "与‘Oumuamua 不同，鲍里索夫彗星长得非常像我们自己太阳系里的彗星。它拖着一条由气体和尘埃组成的发光长尾巴。这给了科学家一个绝佳的机会，去探索其他遥远恒星周围存在哪些化学物质。"
+        },
+        {
+          "en": "Today, powerful new telescopes watch the night sky every hour. Scientists say more interstellar visitors will likely appear in the years to come—and each one helps us solve a tiny piece of space’s greatest mystery!",
+          "zh": "如今，强大的新型望远镜每小时都在守望夜空。科学家们说，在未来的岁月里，很可能还会有更多星际访客出现——而每一个访客，都能帮助我们解开宇宙最大谜题中的一小块拼图！"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ex1",
+          "skillTag": "DETAIL",
+          "questionEn": "How was Comet Borisov different from ‘Oumuamua?",
+          "options": [
+            {
+              "key": "a",
+              "text": "It had a glowing tail like a normal comet."
+            },
+            {
+              "key": "b",
+              "text": "It was shaped like a green cucumber."
+            },
+            {
+              "key": "c",
+              "text": "It was found in Hawaii in 2017."
+            }
+          ],
+          "answer": "a",
+          "clueZh": "回看第二段：Unlike ‘Oumuamua ... It had a long glowing tail.",
+          "explanationZh": "鲍里索夫彗星有一条长长的发光彗尾，看起来更像太阳系里的普通彗星。"
+        },
+        {
+          "id": "ex2",
+          "skillTag": "INFERENCE",
+          "questionEn": "What do scientists expect in the future?",
+          "options": [
+            {
+              "key": "a",
+              "text": "No more objects will enter our solar system."
+            },
+            {
+              "key": "b",
+              "text": "More interstellar visitors will likely be found."
+            },
+            {
+              "key": "c",
+              "text": "Comet Borisov will land on Earth."
+            }
+          ],
+          "answer": "b",
+          "clueZh": "回看最后一段：more interstellar visitors will likely appear...",
+          "explanationZh": "更强大的望远镜会帮助科学家在未来发现更多星际访客！"
+        }
+      ]
+    }
+  }
+}

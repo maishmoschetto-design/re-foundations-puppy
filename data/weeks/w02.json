@@ -1,0 +1,1780 @@
+{
+  "id": "w02",
+  "weekNumber": 2,
+  "unitNumber": 1,
+  "part": "B",
+  "unitTitle": "Mysteries",
+  "unitTitleZh": "未解之谜",
+  "title": "The Lost City of Atlantis",
+  "titleZh": "失落之城亚特兰蒂斯",
+  "topicTag": "历史传奇",
+  "coverImg": "./media/lesson-imgs/w02_cover_raw.jpg",
+  "extraPhotos": [
+    {
+      "url": "./media/lesson-imgs/w02_yonaguni_photo.jpg",
+      "captionEn": "A diver explores the strange steplike structures in the waters near the Yonaguni Islands.",
+      "captionZh": "日本与那国岛附近海底的阶梯状奇特岩石结构（阅读技能练习配图）。"
+    },
+    {
+      "url": "./media/lesson-imgs/w02_santorini_photo.jpg",
+      "captionEn": "The Greek island of Santorini viewed from above.",
+      "captionZh": "俯瞰希腊圣托里尼岛——有人猜测它就是亚特兰蒂斯的原型。"
+    }
+  ],
+  "passageAudioUrl": "./media/audio/w02_passage.mp3",
+  "passageAudioDuration": 123.32,
+  "vocab": [
+    {
+      "id": "w02:lost",
+      "word": "lost",
+      "ipa": "/lɒst/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "no longer existing or no longer known where it is",
+      "defZh": "失落的；不复存在的",
+      "exampleEn": "Most people have heard the story of the lost city of Atlantis.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：lose (v.), loss (n.)",
+      "imgUrl": "./media/vocab-imgs/w02_lost.png",
+      "audioSlug": "lost"
+    },
+    {
+      "id": "w02:greedy",
+      "word": "greedy",
+      "ipa": "/ˈɡriːdi/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "having an excessive desire for wealth, possessions, food or power",
+      "defZh": "贪婪的",
+      "exampleEn": "But the people became greedy—they had many things, but they still wanted more.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：greed (n.) · 反义：generous",
+      "imgUrl": "./media/vocab-imgs/w02_greedy.png",
+      "audioSlug": "greedy"
+    },
+    {
+      "id": "w02:strike",
+      "word": "strike",
+      "ipa": "/straɪk/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to occur suddenly and cause serious harm or damage, especially of a disaster",
+      "defZh": "袭击；撞击",
+      "exampleEn": "Earthquakes and large waves began to strike the island.",
+      "examplePage": "p. 15",
+      "expansion": "不规则变化：strike – struck – struck · 近义：hit",
+      "imgUrl": "./media/vocab-imgs/w02_strike.png",
+      "audioSlug": "strike"
+    },
+    {
+      "id": "w02:finally",
+      "word": "finally",
+      "ipa": "/ˈfaɪnəli/",
+      "pos": "adv.",
+      "category": "core",
+      "defEn": "after a period of time or a series of events",
+      "defZh": "最终；终于",
+      "exampleEn": "Finally, Atlantis sank into the sea.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：final (adj.)",
+      "imgUrl": "./media/vocab-imgs/w02_finally.png",
+      "audioSlug": "finally"
+    },
+    {
+      "id": "w02:sink",
+      "word": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to move downwards beneath the surface of a liquid",
+      "defZh": "下沉；沉没",
+      "exampleEn": "Finally, Atlantis sank into the sea.",
+      "examplePage": "p. 15",
+      "expansion": "不规则变化：sink – sank – sunk · 反义：rise, float",
+      "imgUrl": "./media/vocab-imgs/w02_sink.png",
+      "audioSlug": "sink"
+    },
+    {
+      "id": "w02:report",
+      "word": "report",
+      "ipa": "/rɪˈpɔːt/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to give an account of something that has happened or been observed",
+      "defZh": "报告；报道",
+      "exampleEn": "In 2004, explorer Robert Sarmast reported finding the remains of a city under the sea near Cyprus.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：report (n.), reporter (n.)",
+      "imgUrl": "./media/vocab-imgs/w02_report.png",
+      "audioSlug": "report"
+    },
+    {
+      "id": "w02:remains",
+      "word": "remains",
+      "ipa": "/rɪˈmeɪnz/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "the parts of an object, building or settlement that survive after its destruction",
+      "defZh": "遗迹；残留物",
+      "exampleEn": "In 2004, explorer Robert Sarmast reported finding the remains of a city under the sea near Cyprus.",
+      "examplePage": "p. 15",
+      "expansion": "近义：remnants（常用复数）",
+      "imgUrl": "./media/vocab-imgs/w02_remains.png",
+      "audioSlug": "remains"
+    },
+    {
+      "id": "w02:realize",
+      "word": "realize",
+      "ipa": "/ˈrɪəlaɪz/",
+      "pos": "v.",
+      "category": "core",
+      "defEn": "to become aware of a fact or understand its significance",
+      "defZh": "意识到；认识到",
+      "exampleEn": "However, Sarmast and other scientists later realized the structures he found under the sea were natural, not man-made.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：realization (n.) · 近义：recognize",
+      "imgUrl": "./media/vocab-imgs/w02_realize.png",
+      "audioSlug": "realize"
+    },
+    {
+      "id": "w02:structure",
+      "word": "structure",
+      "ipa": "/ˈstrʌktʃə/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "a building or other object made by joining different parts together",
+      "defZh": "建筑物；结构",
+      "exampleEn": "However, Sarmast and other scientists later realized the structures he found under the sea were natural, not man-made.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：structural (adj.)",
+      "imgUrl": "./media/vocab-imgs/w02_structure.png",
+      "audioSlug": "structure"
+    },
+    {
+      "id": "w02:natural",
+      "word": "natural",
+      "ipa": "/ˈnætʃrəl/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "existing in nature rather than made by people",
+      "defZh": "天然的；自然形成的",
+      "exampleEn": "However, Sarmast and other scientists later realized the structures he found under the sea were natural, not man-made.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：nature (n.) · 反义：man-made",
+      "imgUrl": "./media/vocab-imgs/w02_natural.png",
+      "audioSlug": "natural"
+    },
+    {
+      "id": "w02:author",
+      "word": "author",
+      "ipa": "/ˈɔːθə/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "a person responsible for writing a book, article or other written work",
+      "defZh": "作者",
+      "exampleEn": "Mark Adams, author of the 2016 book Meet Me in Atlantis, believes the city was in Morocco.",
+      "examplePage": "p. 15",
+      "expansion": "近义：writer",
+      "imgUrl": "./media/vocab-imgs/w02_author.png",
+      "audioSlug": "author"
+    },
+    {
+      "id": "w02:similar",
+      "word": "similar",
+      "ipa": "/ˈsɪmɪlə/",
+      "pos": "adj.",
+      "category": "core",
+      "defEn": "sharing many of the same features without being identical",
+      "defZh": "相似的",
+      "exampleEn": "Adams found similar red and black stones in the desert there, very near the Atlantic Ocean.",
+      "examplePage": "p. 15",
+      "expansion": "反义：different · 同根词：similarity (n.)",
+      "imgUrl": "./media/vocab-imgs/w02_similar.png",
+      "audioSlug": "similar"
+    },
+    {
+      "id": "w02:purpose",
+      "word": "purpose",
+      "ipa": "/ˈpɜːpəs/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "the intended aim of an action or the reason for which something exists",
+      "defZh": "目的",
+      "exampleEn": "The purpose of the story may be to teach people not to be greedy.",
+      "examplePage": "p. 15",
+      "expansion": "近义：aim, intention",
+      "imgUrl": "./media/vocab-imgs/w02_purpose.png",
+      "audioSlug": "purpose"
+    },
+    {
+      "id": "w02:piece",
+      "word": "piece",
+      "ipa": "/piːs/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "a single example or item of something",
+      "defZh": "一项；一件（证据）",
+      "exampleEn": "He says “there is not a piece of solid evidence” for a real Atlantis.",
+      "examplePage": "p. 15",
+      "expansion": "搭配：a piece of evidence/advice/news",
+      "imgUrl": "./media/vocab-imgs/w02_piece.png",
+      "audioSlug": "piece"
+    },
+    {
+      "id": "w02:evidence",
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "n.",
+      "category": "core",
+      "defEn": "information, facts or objects that help establish whether a belief or statement is true",
+      "defZh": "证据",
+      "exampleEn": "He says “there is not a piece of solid evidence” for a real Atlantis.",
+      "examplePage": "p. 15",
+      "expansion": "不可数名词 · 同根词：evident (adj.)",
+      "imgUrl": "./media/vocab-imgs/w02_evidence.png",
+      "audioSlug": "evidence"
+    },
+    {
+      "id": "w02:sink into",
+      "word": "sink into",
+      "ipa": "/sɪŋk ˈɪntuː/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "to descend until partly or completely below the surface of something",
+      "defZh": "沉入……",
+      "exampleEn": "Finally, Atlantis sank into the sea.",
+      "examplePage": "p. 15",
+      "expansion": "过去式：sank into",
+      "imgUrl": null,
+      "audioSlug": "sink_into"
+    },
+    {
+      "id": "w02:report doing something",
+      "word": "report doing something",
+      "ipa": "/rɪˈpɔːt ˈduːɪŋ/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "to state that one has performed, experienced or discovered something",
+      "defZh": "报告做过／发现某事",
+      "exampleEn": "In 2004, explorer Robert Sarmast reported finding the remains of a city under the sea near Cyprus.",
+      "examplePage": "p. 15",
+      "expansion": "用法：report 后接动名词 doing",
+      "imgUrl": null,
+      "audioSlug": "report_doing_something"
+    },
+    {
+      "id": "w02:a piece of solid evidence",
+      "word": "a piece of solid evidence",
+      "ipa": "/ə piːs əv ˈsɒlɪd ˈevɪdəns/",
+      "pos": "phr.",
+      "category": "phrase",
+      "defEn": "an item of reliable information or proof that strongly supports a conclusion",
+      "defZh": "一条确凿的证据",
+      "exampleEn": "He says “there is not a piece of solid evidence” for a real Atlantis.",
+      "examplePage": "p. 15",
+      "expansion": "solid 在这里表示“可靠的、确凿的”",
+      "imgUrl": null,
+      "audioSlug": "a_piece_of_solid_evidence"
+    },
+    {
+      "id": "w02:Atlantic Ocean",
+      "word": "Atlantic Ocean",
+      "ipa": "/ətˈlæntɪk ˈəʊʃən/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "the ocean separating the Americas from Europe and Africa",
+      "defZh": "大西洋",
+      "exampleEn": "Over two thousand years ago, the Greek writer Plato wrote about Atlantis, an island in the Atlantic Ocean.",
+      "examplePage": "p. 15",
+      "expansion": "专有名词前加 the",
+      "imgUrl": "./media/vocab-imgs/w02_atlantic_ocean.png",
+      "audioSlug": "atlantic_ocean"
+    },
+    {
+      "id": "w02:earthquake",
+      "word": "earthquake",
+      "ipa": "/ˈɜːθkweɪk/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "a sudden movement of the Earth’s surface, caused by forces within it",
+      "defZh": "地震",
+      "exampleEn": "Earthquakes and large waves began to strike the island.",
+      "examplePage": "p. 15",
+      "expansion": "构词：earth(大地) + quake(震动)",
+      "imgUrl": "./media/vocab-imgs/w02_earthquake.png",
+      "audioSlug": "earthquake"
+    },
+    {
+      "id": "w02:explorer",
+      "word": "explorer",
+      "ipa": "/ɪkˈsplɔːrə/",
+      "pos": "n.",
+      "category": "topic",
+      "defEn": "a person who travels to unfamiliar places in order to investigate them",
+      "defZh": "探险家",
+      "exampleEn": "In 2004, explorer Robert Sarmast reported finding the remains of a city under the sea near Cyprus.",
+      "examplePage": "p. 15",
+      "expansion": "同根词：explore (v.), exploration (n.)",
+      "imgUrl": "./media/vocab-imgs/w02_explorer.png",
+      "audioSlug": "explorer"
+    },
+    {
+      "id": "w02:man-made",
+      "word": "man-made",
+      "ipa": "/ˌmæn ˈmeɪd/",
+      "pos": "adj.",
+      "category": "topic",
+      "defEn": "produced or constructed by humans rather than occurring naturally",
+      "defZh": "人造的",
+      "exampleEn": "However, Sarmast and other scientists later realized the structures he found under the sea were natural, not man-made.",
+      "examplePage": "p. 15",
+      "expansion": "近义：artificial · 反义：natural",
+      "imgUrl": "./media/vocab-imgs/w02_man_made.png",
+      "audioSlug": "man_made"
+    }
+  ],
+  "extraWordAudio": [
+    "sank",
+    "struck",
+    "Plato",
+    "Cyprus",
+    "Morocco",
+    "Richard Ellis",
+    "greedy",
+    "solid"
+  ],
+  "day1": {
+    "podcast": {
+      "titleZh": "沉入海底的黄金之城：亚特兰蒂斯是真的吗？",
+      "audioUrl": "./media/podcast/w02_podcast.mp3",
+      "duration": 58.44,
+      "turns": [
+        {
+          "speaker": "Leo",
+          "en": "Hey Mia! If you could dive under the ocean and find a lost golden city, would you go?",
+          "zh": "嘿，米娅！如果你能潜入海底找到一座失落的黄金之城，你会去吗？",
+          "start": 0.0,
+          "end": 5.57
+        },
+        {
+          "speaker": "Mia",
+          "en": "Yes, in a heartbeat! You are talking about Atlantis, right?",
+          "zh": "当然，一秒都不犹豫！你说的是亚特兰蒂斯，对吧？",
+          "start": 5.85,
+          "end": 11.59
+        },
+        {
+          "speaker": "Leo",
+          "en": "You guessed it! Over two thousand years ago, a Greek writer named Plato told a famous story about this rich island city.",
+          "zh": "猜对啦！两千多年前，古希腊作家柏拉图写下了一个关于这座富饶岛城的著名故事。",
+          "start": 11.87,
+          "end": 19.48
+        },
+        {
+          "speaker": "Mia",
+          "en": "What happened to it? Why did it disappear?",
+          "zh": "它后来怎么了？为什么会消失呢？",
+          "start": 19.76,
+          "end": 24.03
+        },
+        {
+          "speaker": "Leo",
+          "en": "According to Plato, the people became greedy. Earthquakes and huge waves struck the island, and Atlantis sank into the sea!",
+          "zh": "根据柏拉图的说法，岛上的人变得很贪婪。地震和巨浪袭击了小岛，亚特兰蒂斯沉入了大海！",
+          "start": 24.31,
+          "end": 32.04
+        },
+        {
+          "speaker": "Mia",
+          "en": "Whoa, spooky! Have real explorers tried to look for it?",
+          "zh": "哇，好神秘！有真正的探险家去找过它吗？",
+          "start": 32.32,
+          "end": 37.65
+        },
+        {
+          "speaker": "Leo",
+          "en": "Totally! One explorer looked under the sea near Cyprus, and an author even searched the desert in Morocco!",
+          "zh": "当然有！一位探险家在塞浦路斯附近海底寻找，还有一位作家甚至去了摩洛哥的沙漠里寻宝！",
+          "start": 37.93,
+          "end": 44.51
+        },
+        {
+          "speaker": "Mia",
+          "en": "Wait… so did anyone actually find solid evidence?",
+          "zh": "等等……那有人真的找到确凿证据了吗？",
+          "start": 44.79,
+          "end": 49.21
+        },
+        {
+          "speaker": "Leo",
+          "en": "That is our mission today! Let’s read carefully and practice skimming and scanning to find out whether Atlantis is real history—or just a clever story.",
+          "zh": "这就是我们今天的任务！让我们仔细阅读，并练习略读和寻读，看看亚特兰蒂斯是真实历史，还是一个寓言故事。",
+          "start": 49.49,
+          "end": 58.44
+        }
+      ]
+    },
+    "video": {
+      "titleEn": "Unit 1 Review Video: Moon Mystery (Europa)",
+      "titleZh": "单元视频复习：木卫二（重听无字幕挑战）",
+      "videoUrl": "./media/video/u01_moon_mystery.mp4",
+      "posterImg": "./media/lesson-imgs/u01_europa_photo.jpg",
+      "duration": 127.23,
+      "vttBi": "./media/subtitles/u01_moon_mystery.bi.vtt",
+      "vttEn": "./media/subtitles/u01_moon_mystery.en.vtt",
+      "vttZh": "./media/subtitles/u01_moon_mystery.zh.vtt",
+      "cues": [
+        {
+          "id": "V1",
+          "en": "Jupiter is the largest planet in the solar system.",
+          "zh": "木星是太阳系中最大的行星。",
+          "start": 1.12,
+          "end": 5.22
+        },
+        {
+          "id": "V2",
+          "en": "It is so big that 1,300 Earths could fit inside it.",
+          "zh": "它大到里面能装下 1,300 个地球。",
+          "start": 6.3,
+          "end": 12.02
+        },
+        {
+          "id": "V3",
+          "en": "Due to its size, it also has a huge number of moons.",
+          "zh": "正因为体积庞大，它也拥有数量惊人的卫星。",
+          "start": 12.56,
+          "end": 16.84
+        },
+        {
+          "id": "V4",
+          "en": "So far, 79 have been discovered, but there could be more.",
+          "zh": "到目前为止，科学家已发现了 79 颗，可能还有更多。",
+          "start": 17.84,
+          "end": 22.6
+        },
+        {
+          "id": "V5",
+          "en": "Of those 79, one moon is especially interesting to scientists—Europa.",
+          "zh": "在这 79 颗卫星中，有一颗对科学家来说尤其迷人——欧罗巴（木卫二）。",
+          "start": 23.08,
+          "end": 30.18
+        },
+        {
+          "id": "V6",
+          "en": "It is thought that this mysterious moon might be home to other forms of life.",
+          "zh": "人们认为，这颗神秘的卫星上可能存在着其他形式的生命。",
+          "start": 31.48,
+          "end": 36.84
+        },
+        {
+          "id": "V7",
+          "en": "Astronomers have known about Europa for a long time.",
+          "zh": "天文学家很早就知道木卫二的存在了。",
+          "start": 41.72,
+          "end": 45.6
+        },
+        {
+          "id": "V8",
+          "en": "It was discovered in 1610 by Galileo Galilei.",
+          "zh": "它是在 1610 年由科学家伽利略发现的。",
+          "start": 46.24,
+          "end": 51.36
+        },
+        {
+          "id": "V9",
+          "en": "However, scientists still do not know much about it.",
+          "zh": "然而，科学家们对它仍然了解不多。",
+          "start": 51.36,
+          "end": 55.86
+        },
+        {
+          "id": "V10",
+          "en": "Europa is slightly smaller than Earth’s moon, but it looks very different.",
+          "zh": "木卫二比地球的月球略小一点，但它的外表却大不相同。",
+          "start": 56.7,
+          "end": 62.2
+        },
+        {
+          "id": "V11",
+          "en": "Europa’s surface is covered in ice.",
+          "zh": "木卫二的表面覆盖着厚厚的冰层。",
+          "start": 63.02,
+          "end": 65.56
+        },
+        {
+          "id": "V12",
+          "en": "Long lines across the moon show where the ice has cracked.",
+          "zh": "横跨卫星表面的一条条长线，显示了冰层裂开的地方。",
+          "start": 66.46,
+          "end": 70.36
+        },
+        {
+          "id": "V13",
+          "en": "It is thought that beneath the ice is a salty, water ocean, and it is here that scientists think there might be life.",
+          "zh": "人们认为冰层之下藏着一片咸水海洋，而科学家猜测生命就可能存在于这里。",
+          "start": 71.6,
+          "end": 79.68
+        },
+        {
+          "id": "V14",
+          "en": "Water is known to be an important ingredient for life to exist.",
+          "zh": "众所周知，水是生命得以存在的重要条件。",
+          "start": 80.44,
+          "end": 84.88
+        },
+        {
+          "id": "V15",
+          "en": "The ocean water on Europa would be very cold, but scientists have found life in similar conditions on Earth.",
+          "zh": "木卫二的海水会非常寒冷，但科学家已经在地球的类似环境中发现过生命。",
+          "start": 85.82,
+          "end": 93.56
+        },
+        {
+          "id": "V16",
+          "en": "Future missions to Europa are being planned.",
+          "zh": "前往木卫二的未来探测任务正在筹划之中。",
+          "start": 94.42,
+          "end": 97.1
+        },
+        {
+          "id": "V17",
+          "en": "Many scientists would like to send a robot to the moon’s surface.",
+          "zh": "许多科学家希望派一台机器人登上这颗卫星的表面。",
+          "start": 98.5,
+          "end": 102.46
+        },
+        {
+          "id": "V18",
+          "en": "Once there, a robot could drill through the ice, perhaps even deep enough to reach the ocean below.",
+          "zh": "到了那里，机器人可以钻开冰层，甚至可能钻得足够深，抵达下方的海洋。",
+          "start": 103.98,
+          "end": 111.98
+        },
+        {
+          "id": "V19",
+          "en": "But for now, the icy moon’s secrets remain a mystery.",
+          "zh": "但就目前而言，这颗冰封卫星的秘密依然是个未解之谜。",
+          "start": 118.8,
+          "end": 123.28
+        }
+      ],
+      "preVocab": [
+        {
+          "word": "exist",
+          "defEn": "to stay alive or be real",
+          "defZh": "存在；生存"
+        },
+        {
+          "word": "surface",
+          "defEn": "the outside or top part of something",
+          "defZh": "表面"
+        },
+        {
+          "word": "conditions",
+          "defEn": "things like temperature or weather of a place",
+          "defZh": "环境条件"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "v1b",
+          "type": "mcq",
+          "prompt": "Challenge! Who discovered Europa in 1610?",
+          "options": [
+            "a. Plato",
+            "b. Galileo Galilei",
+            "c. Robert Sarmast"
+          ],
+          "answer": "b",
+          "explanationZh": "在 1610 年发现木卫二的天文学家是伽利略！"
+        }
+      ]
+    }
+  },
+  "day2": {
+    "paragraphs": [
+      {
+        "para": "A",
+        "headingZh": "开篇设问：传说还是真相？",
+        "mainIdeaZh": "大多数人都听过失落之城亚特兰蒂斯的故事，作者提出核心疑问：它有任何真实成分吗？",
+        "topicSentenceNoteZh": "A1 引入广为人知的传说；A2 用核心问句确立全文探讨的主线。",
+        "sentences": [
+          {
+            "id": "A1",
+            "para": "A",
+            "en": "Most people have heard the story of the lost city of Atlantis.",
+            "zh": "大多数人都听说过失落之城亚特兰蒂斯的故事。",
+            "start": 6.78,
+            "end": 10.4,
+            "syntaxAnalysisZh": "Most people（主语）；have heard（谓语，现在完成时，表示从过去到现在的经历）；the story of the lost city of Atlantis（宾语，两个 of 短语层层修饰）。",
+            "roleZh": "用大家熟悉的话题开场，拉近与读者的距离。"
+          },
+          {
+            "id": "A2",
+            "para": "A",
+            "en": "But is any part of the story true?",
+            "zh": "但是，这个故事里有任何部分是真的吗？",
+            "start": 11.2,
+            "end": 13.38,
+            "syntaxAnalysisZh": "But（转折连词）；is（系动词，疑问句前置）；any part of the story（主语）；true（表语）。",
+            "roleZh": "全文主旨问句！整篇文章都围绕着回答“它到底是真的吗？”展开。"
+          }
+        ]
+      },
+      {
+        "para": "B",
+        "headingZh": "柏拉图笔下的沉没之岛",
+        "mainIdeaZh": "两千多年前柏拉图记载：亚特兰蒂斯富饶强大，但人们变得贪婪，激怒众神后在地震海啸中沉没。",
+        "topicSentenceNoteZh": "B1 交代故事来源与地点；B2—B5 讲起因（富裕→贪婪→神怒）；B6—B7 讲结局（灾害袭击→沉入大海）。",
+        "sentences": [
+          {
+            "id": "B1",
+            "para": "B",
+            "en": "Over two thousand years ago, the Greek writer Plato wrote about Atlantis, an island in the Atlantic Ocean.",
+            "zh": "两千多年前，希腊作家柏拉图写下了关于亚特兰蒂斯——一座位于大西洋中的岛屿的故事。",
+            "start": 14.28,
+            "end": 21.64,
+            "syntaxAnalysisZh": "Over two thousand years ago（时间状语）；the Greek writer Plato（主语）；wrote about（谓语）；Atlantis（宾语）；an island in the Atlantic Ocean（同位语解释 Atlantis）。",
+            "roleZh": "交代故事最早的作者、时代和传说中的地理位置。"
+          },
+          {
+            "id": "B2",
+            "para": "B",
+            "en": "The island’s people were very rich.",
+            "zh": "岛上的人们非常富有。",
+            "start": 22.56,
+            "end": 25.0,
+            "syntaxAnalysisZh": "The island’s people（主语）；were（系动词）；very rich（表语）。",
+            "roleZh": "铺垫亚特兰蒂斯最初的繁荣。"
+          },
+          {
+            "id": "B3",
+            "para": "B",
+            "en": "They built a big city with many great buildings.",
+            "zh": "他们建造了一座拥有许多宏伟建筑的大城市。",
+            "start": 25.54,
+            "end": 28.28,
+            "syntaxAnalysisZh": "They（主语）；built（谓语，过去式）；a big city（宾语）；with many great buildings（介词短语作后置定语修饰 city）。",
+            "roleZh": "用具体细节展现城市的富裕与辉煌。"
+          },
+          {
+            "id": "B4",
+            "para": "B",
+            "en": "But the people became greedy—they had many things, but they still wanted more.",
+            "zh": "但人们变得贪婪——他们已经拥有很多东西，却仍想要更多。",
+            "start": 28.28,
+            "end": 34.66,
+            "syntaxAnalysisZh": "But（转折连词）；the people（主语）became（系动词）greedy（表语）；破折号后解释 greedy 的含义：had many things, but still wanted more。",
+            "roleZh": "剧情急转直下！破折号顺手帮小学生“在语境中猜出 greedy 的意思”。"
+          },
+          {
+            "id": "B5",
+            "para": "B",
+            "en": "So the gods became angry.",
+            "zh": "于是，众神震怒了。",
+            "start": 35.54,
+            "end": 37.2,
+            "syntaxAnalysisZh": "So（结果连词）；the gods（主语）；became（系动词）；angry（表语）。",
+            "roleZh": "连接“人类贪婪”与“灾难降临”的因果环节。"
+          },
+          {
+            "id": "B6",
+            "para": "B",
+            "en": "Earthquakes and large waves began to strike the island.",
+            "zh": "地震和巨浪开始袭击这座岛屿。",
+            "start": 37.76,
+            "end": 41.12,
+            "syntaxAnalysisZh": "Earthquakes and large waves（并列主语）；began to strike（谓语，begin to do）；the island（宾语）。",
+            "roleZh": "描绘毁灭过程，引入核心动词 strike。"
+          },
+          {
+            "id": "B7",
+            "para": "B",
+            "en": "Finally, Atlantis sank into the sea.",
+            "zh": "最终，亚特兰蒂斯沉入了大海。",
+            "start": 42.06,
+            "end": 45.14,
+            "syntaxAnalysisZh": "Finally（副词，表结果）；Atlantis（主语）；sank（谓语，sink 的不规则过去式）；into the sea（地点状语）。",
+            "roleZh": "交代故事的戏剧性结局，也为后人“海底寻宝”埋下伏笔。"
+          }
+        ]
+      },
+      {
+        "para": "C",
+        "headingZh": "两位探险家的寻找之路",
+        "mainIdeaZh": "许多探险家寻找亚特兰蒂斯（如塞浦路斯的 Sarmast 和摩洛哥的 Adams），但都尚未证实。",
+        "topicSentenceNoteZh": "C1 是本段中心句；C2—C3 为海底寻找案例；C4—C6 为沙漠寻找案例。",
+        "sentences": [
+          {
+            "id": "C1",
+            "para": "C",
+            "en": "Many explorers have looked for Atlantis.",
+            "zh": "许多探险家都寻找过亚特兰蒂斯。",
+            "start": 46.36,
+            "end": 48.5,
+            "syntaxAnalysisZh": "Many explorers（主语）；have looked for（谓语，现在完成时，表示直到现在仍不断有人找）；Atlantis（宾语）。",
+            "roleZh": "本段总起句，直接引出下面两个真实人物例子。"
+          },
+          {
+            "id": "C2",
+            "para": "C",
+            "en": "In 2004, explorer Robert Sarmast reported finding the remains of a city under the sea near Cyprus.",
+            "zh": "2004 年，探险家罗伯特·萨马斯特报告称在塞浦路斯附近海底发现了一座城市的遗迹。",
+            "start": 49.76,
+            "end": 57.6,
+            "syntaxAnalysisZh": "In 2004（时间状语）；explorer Robert Sarmast（主语）；reported（谓语）；finding the remains of a city...（动名词短语作 report 的宾语）。",
+            "roleZh": "例证 1：塞浦路斯海底线索。"
+          },
+          {
+            "id": "C3",
+            "para": "C",
+            "en": "However, Sarmast and other scientists later realized the structures he found under the sea were natural, not man-made.",
+            "zh": "然而，萨马斯特和其他科学家后来意识到，他在海底发现的结构是天然形成的，而非人造的。",
+            "start": 58.56,
+            "end": 68.16,
+            "syntaxAnalysisZh": "However（转折副词）；Sarmast and other scientists（主语）；later（状语）；realized（谓语）；[that] the structures [he found under the sea] were natural, not man-made（宾语从句中嵌套了省略 that 的定语从句）。",
+            "roleZh": "及时反转！展现科学家修正自我认识、尊重事实的态度。"
+          },
+          {
+            "id": "C4",
+            "para": "C",
+            "en": "Mark Adams, author of the 2016 book Meet Me in Atlantis, believes the city was in Morocco.",
+            "zh": "2016 年出版的《在亚特兰蒂斯遇见我》一书的作者马克·亚当斯认为，这座城市位于摩洛哥。",
+            "start": 69.08,
+            "end": 76.6,
+            "syntaxAnalysisZh": "Mark Adams（主语）；author of the 2016 book Meet Me in Atlantis（同位语）；believes（谓语）；[that] the city was in Morocco（省略 that 的宾语从句）。",
+            "roleZh": "例证 2：从海洋转向陆地沙漠的新推测。"
+          },
+          {
+            "id": "C5",
+            "para": "C",
+            "en": "Plato wrote about red and black stone circles around the city.",
+            "zh": "柏拉图曾写到城市周围有红色和黑色的石圈。",
+            "start": 78.24,
+            "end": 82.08,
+            "syntaxAnalysisZh": "Plato（主语）；wrote about（谓语）；red and black stone circles around the city（宾语，around the city 作后置定语）。",
+            "roleZh": "为亚当斯的摩洛哥假说提供对比依据。"
+          },
+          {
+            "id": "C6",
+            "para": "C",
+            "en": "Adams found similar red and black stones in the desert there, very near the Atlantic Ocean.",
+            "zh": "亚当斯在那里的沙漠中发现了相似的红黑石头，位置非常靠近大西洋。",
+            "start": 82.08,
+            "end": 88.92,
+            "syntaxAnalysisZh": "Adams（主语）；found（谓语）；similar red and black stones（宾语）；in the desert there（地点状语）；very near the Atlantic Ocean（补充地点说明）。",
+            "roleZh": "解释为什么亚当斯相信摩洛哥——石头颜色与位置都和柏拉图描述相似！"
+          }
+        ]
+      },
+      {
+        "para": "D",
+        "headingZh": "多数人的观点：只是一个寓言",
+        "mainIdeaZh": "大多数人认为亚特兰蒂斯只是用来警示世人不要贪婪的故事，没有任何确凿证据证明它真实存在。",
+        "topicSentenceNoteZh": "D1 亮出主流看法；D2 点出故事寓意；D3—D4 引用作家 Ellis 强化“缺乏证据”。",
+        "sentences": [
+          {
+            "id": "D1",
+            "para": "D",
+            "en": "Most people, however, think Atlantis is simply a story.",
+            "zh": "然而，大多数人认为亚特兰蒂斯不过是一个故事。",
+            "start": 89.94,
+            "end": 93.92,
+            "syntaxAnalysisZh": "Most people（主语）；however（插入语转折）；think（谓语）；[that] Atlantis is simply a story（宾语从句）。",
+            "roleZh": "与 C 段的寻找者形成对比，转向主流冷静视角。"
+          },
+          {
+            "id": "D2",
+            "para": "D",
+            "en": "The purpose of the story may be to teach people not to be greedy.",
+            "zh": "这个故事的目的也许是教导人们不要贪婪。",
+            "start": 94.68,
+            "end": 98.88,
+            "syntaxAnalysisZh": "The purpose of the story（主语）；may be（系动词，表推测）；to teach people not to be greedy（动词不定式作表语；teach sb. not to do sth.）。",
+            "roleZh": "解释“如果它是虚构的，柏拉图为什么要写它？”。"
+          },
+          {
+            "id": "D3",
+            "para": "D",
+            "en": "Richard Ellis also wrote a book about Atlantis in 1999.",
+            "zh": "理查德·埃利斯也在 1999 年写了一本关于亚特兰蒂斯的书。",
+            "start": 100.02,
+            "end": 102.4,
+            "syntaxAnalysisZh": "Richard Ellis（主语）；also（副词）；wrote（谓语）；a book about Atlantis（宾语）；in 1999（时间状语）。",
+            "roleZh": "引入另一位权威作者观点作为补充论据。"
+          },
+          {
+            "id": "D4",
+            "para": "D",
+            "en": "He says “there is not a piece of solid evidence” for a real Atlantis.",
+            "zh": "他说，关于真实的亚特兰蒂斯，“连一条确凿的证据都没有”。",
+            "start": 103.38,
+            "end": 108.52,
+            "syntaxAnalysisZh": "He（主语）；says（谓语）；“there is not a piece of solid evidence” for a real Atlantis（直接引语，there be 句型，evidence 不可数，用 a piece of 计数）。",
+            "roleZh": "用有力的引号原话收束 D 段论点。"
+          }
+        ]
+      },
+      {
+        "para": "E",
+        "headingZh": "结尾留白：神秘仍在继续",
+        "mainIdeaZh": "亚特兰蒂斯到底是真是假尚无定论，它的谜团将长久陪伴人类。",
+        "topicSentenceNoteZh": "E1 首尾呼应 A2 提问；E2 得出开放性结论。",
+        "sentences": [
+          {
+            "id": "E1",
+            "para": "E",
+            "en": "So was the island real or not?",
+            "zh": "那么，这座岛屿到底是真实存在的还是虚构的呢？",
+            "start": 108.52,
+            "end": 112.64,
+            "syntaxAnalysisZh": "So（承接连词）；was（系动词前置）；the island（主语）；real or not（选择性表语）。",
+            "roleZh": "巧妙呼应开头 A2 的问句，形成首尾闭环。"
+          },
+          {
+            "id": "E2",
+            "para": "E",
+            "en": "We only know one thing: The mystery of Atlantis will be with us for a long time.",
+            "zh": "我们只知道一件事：亚特兰蒂斯之谜还将伴随我们很久很久。",
+            "start": 113.32,
+            "end": 119.66,
+            "syntaxAnalysisZh": "We only know one thing（主句）；冒号后为同位语解释 one thing：The mystery of Atlantis will be with us for a long time。",
+            "roleZh": "总结全文，保留未解之谜的魅力。"
+          }
+        ]
+      }
+    ],
+    "footnotes": [
+      {
+        "num": "1",
+        "en": "earthquake: the shaking of the ground caused by movement of the Earth.",
+        "zh": "地震：地壳运动引起的大地震动。"
+      },
+      {
+        "num": "2",
+        "en": "remains: the parts that are left after most of it is gone.",
+        "zh": "遗迹：主体消失后留存下来的残余部分。"
+      },
+      {
+        "num": "3",
+        "en": "evidence: anything that makes you believe that something is true.",
+        "zh": "证据：能让你相信某事为真的事实或材料。"
+      }
+    ],
+    "mindMap": {
+      "rootEn": "The Lost City of Atlantis",
+      "rootZh": "失落之城亚特兰蒂斯",
+      "branches": [
+        {
+          "id": "w2b1",
+          "en": "Plato’s Story (2,000+ yrs ago)",
+          "zh": "柏拉图的传说",
+          "color": "#5B8FB9",
+          "items": [
+            {
+              "en": "rich island in the Atlantic Ocean",
+              "zh": "大西洋里的富饶岛屿"
+            },
+            {
+              "en": "people became greedy → gods got angry",
+              "zh": "人们变得贪婪 → 众神震怒"
+            },
+            {
+              "en": "earthquakes & waves → sank into the sea",
+              "zh": "地震海啸 → 沉入大海"
+            }
+          ]
+        },
+        {
+          "id": "w2b2",
+          "en": "Modern Explorers",
+          "zh": "现代探险家的寻找",
+          "color": "#6BA292",
+          "items": [
+            {
+              "en": "Robert Sarmast (2004, Cyprus)",
+              "zh": "萨马斯特（2004 塞浦路斯）",
+              "children": [
+                {
+                  "en": "underwater structures were natural, not man-made",
+                  "zh": "海底结构其实是天然的"
+                }
+              ]
+            },
+            {
+              "en": "Mark Adams (2016, Morocco)",
+              "zh": "亚当斯（2016 摩洛哥）",
+              "children": [
+                {
+                  "en": "found similar red & black stones in desert",
+                  "zh": "发现相似红黑石头"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2b3",
+          "en": "Real or Just a Story?",
+          "zh": "真有其城还是寓言？",
+          "color": "#A67C9B",
+          "items": [
+            {
+              "en": "purpose: teach people not to be greedy",
+              "zh": "寓意：警示人们不要贪婪"
+            },
+            {
+              "en": "Richard Ellis: no solid evidence",
+              "zh": "埃利斯：无确凿证据"
+            },
+            {
+              "en": "mystery will stay with us a long time",
+              "zh": "谜团还将伴随我们很久"
+            }
+          ]
+        }
+      ]
+    },
+    "vocabBuildingNote": {
+      "title": "不规则动词变形：sink / strike",
+      "summaryZh": "英语中很多常见动词过去式不是简单加 -ed！记住本课一对“灾难拍档”：sink → sank（沉没）、strike → struck（袭击）。",
+      "examples": [
+        {
+          "en": "If you drop coins in water, they sink. / Sadly, their small boat sank.",
+          "zh": "sink（一般现在时）/ sank（过去式）"
+        },
+        {
+          "en": "Earthquakes often strike here. / Large waves struck the ship last night.",
+          "zh": "strike（一般现在时）/ struck（过去式）"
+        }
+      ]
+    }
+  },
+  "day3": {
+    "vocabQuiz": {
+      "contextMcqs": [
+        {
+          "id": "w2vq1",
+          "phrase": "there is not a piece of solid evidence",
+          "target": "solid",
+          "promptSuffixZh": "中的 solid 是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "坚硬的石头"
+            },
+            {
+              "key": "B",
+              "text": "确凿可靠的"
+            },
+            {
+              "key": "C",
+              "text": "彩色的"
+            },
+            {
+              "key": "D",
+              "text": "巨大的"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "熟词僻义陷阱！solid 平时指“固体的/坚硬的”，修饰 evidence 时引申为“确凿的、牢靠的”。",
+          "vocabId": "w02:a piece of solid evidence"
+        },
+        {
+          "id": "w2vq2",
+          "phrase": "the structures were natural, not man-made",
+          "target": "natural",
+          "promptSuffixZh": "的意思是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "人类建造的"
+            },
+            {
+              "key": "B",
+              "text": "自然形成的"
+            },
+            {
+              "key": "C",
+              "text": "被破坏的"
+            },
+            {
+              "key": "D",
+              "text": "非常古老的"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "反义对照线索：原文紧接着写 not man-made（非人造的），即可秒判 natural = 天然的！",
+          "vocabId": "w02:natural"
+        },
+        {
+          "id": "w2vq3",
+          "phrase": "Sarmast reported finding the remains of a city",
+          "target": "remains",
+          "promptSuffixZh": "在这里是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "动词：保持不变"
+            },
+            {
+              "key": "B",
+              "text": "名词：遗迹、残留物"
+            },
+            {
+              "key": "C",
+              "text": "形容词：剩下的"
+            },
+            {
+              "key": "D",
+              "text": "副词：依然"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "词性陷阱！remain 作动词是“保持/停留”，加 -s 作名词 the remains 指“遗迹、遗址”。",
+          "vocabId": "w02:remains"
+        },
+        {
+          "id": "w2vq4",
+          "phrase": "The purpose of the story may be to teach people...",
+          "target": "purpose",
+          "promptSuffixZh": "中的 purpose 指：",
+          "options": [
+            {
+              "key": "A",
+              "text": "故事发生地点"
+            },
+            {
+              "key": "B",
+              "text": "故事作者"
+            },
+            {
+              "key": "C",
+              "text": "目的、意图"
+            },
+            {
+              "key": "D",
+              "text": "出版时间"
+            }
+          ],
+          "answer": "C",
+          "trapNoteZh": "问某事的 purpose，相当于问“Why?（为什么？）”",
+          "vocabId": "w02:purpose"
+        },
+        {
+          "id": "w2vq5",
+          "phrase": "Earthquakes and large waves began to strike the island.",
+          "target": "strike",
+          "promptSuffixZh": "的意思是：",
+          "options": [
+            {
+              "key": "A",
+              "text": "保护"
+            },
+            {
+              "key": "B",
+              "text": "（灾害）突然袭击"
+            },
+            {
+              "key": "C",
+              "text": "绕过"
+            },
+            {
+              "key": "D",
+              "text": "发现"
+            }
+          ],
+          "answer": "B",
+          "trapNoteZh": "strike 有“罢工、敲钟、突然袭击”等多义，和地震/巨浪搭配时是“袭击”。",
+          "vocabId": "w02:strike"
+        }
+      ],
+      "matchPairs": [
+        {
+          "left": "finally",
+          "right": "lastly, in the end",
+          "vocabId": "w02:finally"
+        },
+        {
+          "left": "lost",
+          "right": "unable to be found",
+          "vocabId": "w02:lost"
+        },
+        {
+          "left": "struck",
+          "right": "suddenly hit",
+          "vocabId": "w02:strike"
+        },
+        {
+          "left": "sink",
+          "right": "to move slowly downwards, often in water",
+          "vocabId": "w02:sink"
+        }
+      ],
+      "textbookCloze": {
+        "title": "Santorini & Atlantis（圣托里尼岛）— 教材原版练习",
+        "passageEn": "Some people believe Santorini is the likely location for Atlantis. In the past, it was struck by earthquakes, causing parts of the island to sink. However, important differences show the mystery is still unsolved.",
+        "items": [
+          {
+            "id": "w2tc1",
+            "prompt": "Something natural is ___ by humans.",
+            "blanks": [
+              "not made"
+            ],
+            "wordBank": [
+              "made",
+              "not made",
+              "part",
+              "all",
+              "Why?",
+              "Where?",
+              "tell",
+              "don’t tell"
+            ],
+            "explanationZh": "天然的东西不是人类制造的（not made by humans）。"
+          },
+          {
+            "id": "w2tc2",
+            "prompt": "A piece of something is ___ of it.",
+            "blanks": [
+              "part"
+            ],
+            "wordBank": [
+              "made",
+              "not made",
+              "part",
+              "all",
+              "Why?",
+              "Where?",
+              "tell",
+              "don’t tell"
+            ],
+            "explanationZh": "a piece of 表示其中一部分（part）。"
+          },
+          {
+            "id": "w2tc3",
+            "prompt": "To find out the purpose of something, ask “___”",
+            "blanks": [
+              "Why?"
+            ],
+            "wordBank": [
+              "made",
+              "not made",
+              "part",
+              "all",
+              "Why?",
+              "Where?",
+              "tell",
+              "don’t tell"
+            ],
+            "explanationZh": "询问目的用 Why?"
+          },
+          {
+            "id": "w2tc4",
+            "prompt": "When you report something, you ___ others about it.",
+            "blanks": [
+              "tell"
+            ],
+            "wordBank": [
+              "made",
+              "not made",
+              "part",
+              "all",
+              "Why?",
+              "Where?",
+              "tell",
+              "don’t tell"
+            ],
+            "explanationZh": "report = 告诉、报道（tell others about it）。"
+          }
+        ]
+      },
+      "wordUsage": {
+        "title": "不规则动词实战：sink / sank / strike / struck",
+        "ruleZh": "先判断时间！过去发生的事（last night / sadly...）用 sank 或 struck；一般规律或情态动词后用原形 sink 或 strike。",
+        "items": [
+          {
+            "id": "w2wu1",
+            "prompt": "Last night, large waves ___ the side of the ship.",
+            "options": [
+              {
+                "key": "strike",
+                "text": "strike"
+              },
+              {
+                "key": "struck",
+                "text": "struck"
+              }
+            ],
+            "answer": "struck",
+            "explanationZh": "Last night 是一般过去时标志，用 struck。"
+          },
+          {
+            "id": "w2wu2",
+            "prompt": "If you drop coins in water, they ___.",
+            "options": [
+              {
+                "key": "sink",
+                "text": "sink"
+              },
+              {
+                "key": "sank",
+                "text": "sank"
+              }
+            ],
+            "answer": "sink",
+            "explanationZh": "描述普遍科学规律，用一般现在时原形 sink。"
+          },
+          {
+            "id": "w2wu3",
+            "prompt": "Earthquakes often ___ in countries along the Pacific.",
+            "options": [
+              {
+                "key": "strike",
+                "text": "strike"
+              },
+              {
+                "key": "struck",
+                "text": "struck"
+              }
+            ],
+            "answer": "strike",
+            "explanationZh": "often 表示经常发生，用原形 strike。"
+          },
+          {
+            "id": "w2wu4",
+            "prompt": "Sadly, their small boat ___ in the storm.",
+            "options": [
+              {
+                "key": "sink",
+                "text": "sink"
+              },
+              {
+                "key": "sank",
+                "text": "sank"
+              }
+            ],
+            "answer": "sank",
+            "explanationZh": "讲述过去发生的沉船事件，用过去式 sank。"
+          }
+        ]
+      }
+    },
+    "thinking": {
+      "skillName": "Synthesizing Information（综合对比两大谜题）",
+      "skillTipZh": "把 Week 1 的 ‘Oumuamua 和 Week 2 的 Atlantis 放在一起比较，学会用证据支持自己的判断！",
+      "items": [
+        {
+          "id": "w2th1",
+          "kind": "evidence",
+          "statementEn": "Which clue supports the idea that Atlantis was NOT real?",
+          "statementZh": "下面哪条线索支持“亚特兰蒂斯不是真的”？",
+          "options": [
+            {
+              "key": "a",
+              "text": "Mark Adams found red and black stones in Morocco."
+            },
+            {
+              "key": "b",
+              "text": "Richard Ellis says there is not a piece of solid evidence."
+            },
+            {
+              "key": "c",
+              "text": "Plato wrote about a big city over 2,000 years ago."
+            }
+          ],
+          "answer": "b",
+          "cluePara": "D",
+          "explanationZh": "Richard Ellis 明确指出“没有一条确凿证据”，直接支持“只是故事”的观点。"
+        },
+        {
+          "id": "w2th2",
+          "kind": "open",
+          "statementEn": "Which mystery do you think will be MORE difficult to solve: Atlantis or ‘Oumuamua? Why?",
+          "statementZh": "（教材思辨题）你觉得亚特兰蒂斯和‘Oumuamua 哪一个谜题更难解开？为什么？",
+          "explanationZh": "两种观点都很棒！关键是能给出来自课文的合理理由。",
+          "sampleAnswerEn": "I think ‘Oumuamua will be harder to solve because it can no longer be seen from Earth, so we cannot easily fly a probe to study it again. / Or: Atlantis may be harder because if it never existed, we will never find proof!"
+        }
+      ]
+    },
+    "grammar": {
+      "focusTitle": "report doing 与不可数名词 evidence",
+      "miniLessonZh": "记住两个超高频写作加分点：① report 后面接动词时要用 -ing 形式（reported finding）；② evidence 是不可数名词，不能说 an evidence，要说 a piece of evidence！",
+      "questions": [
+        {
+          "id": "w2g1",
+          "prompt": "Robert Sarmast reported ___ the remains of a city under the sea.",
+          "options": [
+            {
+              "key": "A",
+              "text": "find"
+            },
+            {
+              "key": "B",
+              "text": "finding"
+            },
+            {
+              "key": "C",
+              "text": "to find"
+            }
+          ],
+          "answer": "B",
+          "explanationZh": "固定结构：report doing something（报告做过/发现某事）。"
+        },
+        {
+          "id": "w2g2",
+          "prompt": "Which sentence is grammatically CORRECT?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is not an evidence for Atlantis."
+            },
+            {
+              "key": "B",
+              "text": "There is not a piece of solid evidence."
+            },
+            {
+              "key": "C",
+              "text": "There are many evidences in Cyprus."
+            }
+          ],
+          "answer": "B",
+          "explanationZh": "evidence 是不可数名词，表达“一条证据”要用 a piece of evidence。"
+        },
+        {
+          "id": "w2g3",
+          "prompt": "The purpose of the story may be to teach people ___ greedy.",
+          "options": [
+            {
+              "key": "A",
+              "text": "not to be"
+            },
+            {
+              "key": "B",
+              "text": "to not being"
+            },
+            {
+              "key": "C",
+              "text": "don’t be"
+            }
+          ],
+          "answer": "A",
+          "explanationZh": "teach sb. not to do sth.（教某人不要做某事）是不定式否定结构。"
+        }
+      ]
+    },
+    "readingQuiz": {
+      "infoCards": [
+        {
+          "para": "B",
+          "sentenceWithBlanks": "Over 2,000 years ago, ___ wrote about Atlantis, which finally ___ into the sea.",
+          "blanks": [
+            "Plato",
+            "sank"
+          ],
+          "hintZh": "回看 B1 和 B7：谁写的？最后怎么了？"
+        },
+        {
+          "para": "C",
+          "sentenceWithBlanks": "In 2004, Sarmast realized the underwater structures were ___, not ___.",
+          "blanks": [
+            "natural",
+            "man-made"
+          ],
+          "hintZh": "回看 C3：是天然的还是人造的？"
+        },
+        {
+          "para": "D",
+          "sentenceWithBlanks": "The ___ of the story may be to teach people not to be ___.",
+          "blanks": [
+            "purpose",
+            "greedy"
+          ],
+          "hintZh": "回看 D2：故事的目的是教人不要怎样？"
+        }
+      ],
+      "wordBank": [
+        "Plato",
+        "sank",
+        "natural",
+        "man-made",
+        "purpose",
+        "greedy"
+      ],
+      "mcqs": [
+        {
+          "id": "w2rc1",
+          "skillTag": "GIST",
+          "questionEn": "What could be another title for the reading?",
+          "options": [
+            {
+              "key": "a",
+              "text": "Atlantis Sinks"
+            },
+            {
+              "key": "b",
+              "text": "Is Atlantis Real?"
+            },
+            {
+              "key": "c",
+              "text": "I Found Atlantis!"
+            }
+          ],
+          "answer": "b",
+          "cluePara": "A",
+          "clueZh": "看 A2 开头提问和 E1 结尾提问：整篇文章都在讨论“它是不是真的”。",
+          "explanationZh": "b 完美概括了全文核心问题！"
+        },
+        {
+          "id": "w2rc2",
+          "skillTag": "SEQUENCE",
+          "questionEn": "What happened after Robert Sarmast said he found Atlantis?",
+          "options": [
+            {
+              "key": "a",
+              "text": "He wrote a book about his findings."
+            },
+            {
+              "key": "b",
+              "text": "Richard Ellis said that Atlantis was not real."
+            },
+            {
+              "key": "c",
+              "text": "He found out the structures were not man-made."
+            }
+          ],
+          "answer": "c",
+          "cluePara": "C",
+          "clueZh": "定位 C3 的 However ... later realized...",
+          "explanationZh": "萨马斯特和科学家后来意识到海底结构是天然形成的，而非人造的。"
+        },
+        {
+          "id": "w2rc3",
+          "skillTag": "MAIN IDEA",
+          "questionEn": "What is the main idea of paragraph C?",
+          "options": [
+            {
+              "key": "a",
+              "text": "Scientists believe Atlantis is just a story."
+            },
+            {
+              "key": "b",
+              "text": "Explorers found a city under the sea near Morocco."
+            },
+            {
+              "key": "c",
+              "text": "People have looked for Atlantis, but no one has found it."
+            }
+          ],
+          "answer": "c",
+          "cluePara": "C",
+          "clueZh": "抓 C 段总起句 C1 并综合两位探险家的结果。",
+          "explanationZh": "两位探险家都寻找过，但都没有真正找到确认的亚特兰蒂斯遗址。"
+        },
+        {
+          "id": "w2rc4",
+          "skillTag": "DETAIL",
+          "questionEn": "Why does Mark Adams believe Atlantis could be in Morocco?",
+          "options": [
+            {
+              "key": "a",
+              "text": "He discovered the remains of houses in the ocean there."
+            },
+            {
+              "key": "b",
+              "text": "He found colored stones similar to ones described by Plato."
+            },
+            {
+              "key": "c",
+              "text": "He found a map that showed Atlantis’s location."
+            }
+          ],
+          "answer": "b",
+          "cluePara": "C",
+          "clueZh": "定位 C5—C6：red and black stones！",
+          "explanationZh": "他在摩洛哥沙漠发现了和柏拉图描述相似的红黑石头。"
+        },
+        {
+          "id": "w2rc5",
+          "skillTag": "PARAPHRASING",
+          "questionEn": "Which sentence is closest in meaning to “there is not a piece of solid evidence”?",
+          "options": [
+            {
+              "key": "a",
+              "text": "There is only one reason to believe the story is true."
+            },
+            {
+              "key": "b",
+              "text": "The story of Atlantis is made up of many small pieces."
+            },
+            {
+              "key": "c",
+              "text": "There is nothing to make us believe the Atlantis story is true."
+            }
+          ],
+          "answer": "c",
+          "cluePara": "D",
+          "clueZh": "连一条确凿证据都没有 = 没有任何东西能让我们相信故事是真的。",
+          "explanationZh": "paraphrasing（同义转述）题：准确抓住“零证据”。"
+        }
+      ],
+      "skillDrill": {
+        "title": "Reading Skill: Skimming vs. Scanning（略读还是寻读？）",
+        "tipZh": "想知道【整体大意/情感态度/文章基调】用 Skim（略读）；想找【具体人名/地名/引语/数字】用 Scan（寻读）！",
+        "items": [
+          {
+            "id": "w2sk1",
+            "prompt": "To see if a story is funny or serious, you should:",
+            "options": [
+              {
+                "key": "Skim",
+                "text": "Skim（略读）"
+              },
+              {
+                "key": "Scan",
+                "text": "Scan（寻读）"
+              }
+            ],
+            "answer": "Skim",
+            "explanationZh": "判断整体氛围风格需要快速浏览全篇，属于 Skim。"
+          },
+          {
+            "id": "w2sk2",
+            "prompt": "To find the names of countries mentioned, you should:",
+            "options": [
+              {
+                "key": "Skim",
+                "text": "Skim（略读）"
+              },
+              {
+                "key": "Scan",
+                "text": "Scan（寻读）"
+              }
+            ],
+            "answer": "Scan",
+            "explanationZh": "搜寻大写地名属于精准定位，是 Scan。"
+          },
+          {
+            "id": "w2sk3",
+            "prompt": "To find a quote (“ ”) by a scientist, you should:",
+            "options": [
+              {
+                "key": "Skim",
+                "text": "Skim（略读）"
+              },
+              {
+                "key": "Scan",
+                "text": "Scan（寻读）"
+              }
+            ],
+            "answer": "Scan",
+            "explanationZh": "寻找引号原话属于 Scan。"
+          },
+          {
+            "id": "w2sk4",
+            "prompt": "Skim “The Lost Continent of Mu” (教材 p.17): What is it mainly about?",
+            "options": [
+              {
+                "key": "a",
+                "text": "A diver who found Atlantis in the Pacific"
+              },
+              {
+                "key": "b",
+                "text": "A scientist who believes he found a lost land near Japan"
+              },
+              {
+                "key": "c",
+                "text": "A strange structure found in a Japanese city"
+              }
+            ],
+            "answer": "b",
+            "explanationZh": "教授 Masaaki Kimura 认为日本与那国岛附近海底有失落大陆 Mu 的遗迹！"
+          }
+        ]
+      }
+    }
+  },
+  "day4": {
+    "oral": {
+      "arcPromptZh": "按“传说起源 → 沉没原因 → 探险家寻找 → 主流观点 → 结尾留白”复述！",
+      "hedgingTipZh": "小提醒：讲现代观点时记得分清“谁认为它是真的”和“谁认为它只是故事”！",
+      "quadrants": [
+        {
+          "id": "w2q1",
+          "pillColor": "#3B82F6",
+          "bgColor": "#EFF6FF",
+          "titleEn": "Plato’s famous story",
+          "titleZh": "柏拉图的故事",
+          "emojiScene": "📜🏛️🌊",
+          "bulletsEn": [
+            "Written over 2,000 years ago",
+            "Rich island in the Atlantic Ocean",
+            "People got greedy → earthquakes → sank!"
+          ]
+        },
+        {
+          "id": "w2q2",
+          "pillColor": "#10B981",
+          "bgColor": "#ECFDF5",
+          "titleEn": "Robert Sarmast (2004)",
+          "titleZh": "海底搜寻（2004）",
+          "emojiScene": "🤿🏝️🪨",
+          "speechBubble": "“Oh, they’re natural rocks!”",
+          "bulletsEn": [
+            "Reported remains near Cyprus",
+            "Later realized structures were natural",
+            "Not man-made!"
+          ]
+        },
+        {
+          "id": "w2q3",
+          "pillColor": "#EC4899",
+          "bgColor": "#FDF2F8",
+          "titleEn": "Mark Adams (2016)",
+          "titleZh": "沙漠寻找（2016）",
+          "emojiScene": "🏜️📕🔴",
+          "bulletsEn": [
+            "Author of Meet Me in Atlantis",
+            "Looked in Morocco near the Atlantic",
+            "Found similar red & black stones"
+          ]
+        },
+        {
+          "id": "w2q4",
+          "pillColor": "#8B5CF6",
+          "bgColor": "#F5F3FF",
+          "titleEn": "Just a lesson?",
+          "titleZh": "也许只是个寓言",
+          "emojiScene": "⚖️❓✨",
+          "speechBubble": "“No solid evidence!”",
+          "bulletsEn": [
+            "Purpose: teach not to be greedy",
+            "Richard Ellis: no solid evidence",
+            "Still a mystery today"
+          ]
+        }
+      ],
+      "modelText": "More than two thousand years ago, the Greek writer Plato wrote about Atlantis, a rich island in the Atlantic Ocean. When its people became greedy, earthquakes and big waves struck, and Atlantis finally sank into the sea. Many explorers have tried to find it. Robert Sarmast looked near Cyprus, but the structures were natural, not man-made. Mark Adams looked in Morocco because he found similar red and black stones there. However, most experts like Richard Ellis say there is no solid evidence. So Atlantis may just be a story to teach us not to be greedy—and the mystery continues!",
+      "modelZh": "两千多年前，希腊作家柏拉图写下了大西洋上一座富饶岛屿——亚特兰蒂斯的故事。当岛民变得贪婪时，地震和巨浪来袭，亚特兰蒂斯最终沉入大海。许多探险家曾试图找到它。萨马斯特在塞浦路斯附近寻找，但那些结构其实是天然的，并非人造的。亚当斯在摩洛哥寻找，因为他在那里发现了相似的红黑石头。然而，像埃利斯这样的大多数专家认为没有确凿证据。所以，亚特兰蒂斯也许只是一个教导我们不要贪婪的故事——而这个谜团仍在继续！",
+      "modelAudioUrl": "./media/extra-audio/w02_oral_model.mp3",
+      "modelDuration": 39.89
+    },
+    "writing": {
+      "promptEn": "If you were an explorer looking for a lost city, would you believe Atlantis was real or just a story? Write 50–80 words!",
+      "promptZh": "如果你是一名寻找失落之城的探险家，你会相信亚特兰蒂斯真的存在，还是认为它只是个寓言？写 50–80 词说说理由！",
+      "targetWords": [
+        "lost",
+        "explorer",
+        "natural",
+        "evidence",
+        "purpose",
+        "greedy",
+        "similar"
+      ],
+      "brainstormPromptsZh": [
+        "观点选择：相信可能存在 / 认为只是寓言 / 半信半疑继续探索",
+        "引用 1–2 个课文案例（Sarmast 的天然结构、Adams 的红黑石头或 Ellis 的“无证据”）",
+        "结尾升华：哪怕只是传说，它教给了我们什么道理？"
+      ],
+      "frames": [
+        {
+          "label": "开头引入",
+          "template": "Many people wonder if the lost city of Atlantis was real."
+        },
+        {
+          "label": "我的观点",
+          "template": "I think Atlantis is probably ___, because ___."
+        },
+        {
+          "label": "对比证据",
+          "template": "Even though explorers found ___, there is still no solid evidence."
+        },
+        {
+          "label": "结尾启发",
+          "template": "Still, the purpose of the story reminds us not to be greedy!"
+        }
+      ],
+      "modelEssayEn": "Many people wonder if the lost city of Atlantis was real. In my view, Atlantis is probably just a clever story created by Plato. Even though explorer Mark Adams found similar red and black stones in Morocco, experts say there is not a piece of solid evidence. Also, the underwater structures near Cyprus turned out to be natural, not man-made. Still, I love the story because its purpose is to teach people not to be greedy!",
+      "modelEssayZh": "很多人都想知道失落之城亚特兰蒂斯是否真实存在。在我看来，它很可能只是柏拉图创作的一个巧妙寓言。尽管探险家马克·亚当斯在摩洛哥发现了相似的红黑石头，但专家表示仍没有任何确凿证据。而且塞浦路斯附近的海底结构也被证明是天然的而非人造的。不过我还是很喜欢这个故事，因为它的目的是教导人们不要贪婪！",
+      "checklistZh": [
+        "有没有用上至少 3 个本课核心词？",
+        "有没有区分 natural 和 man-made、正确使用 solid evidence？",
+        "有没有写出自己的思考，而不只是照抄课文？"
+      ]
+    },
+    "extensionReading": {
+      "titleEn": "Santorini: A Real Island Like Atlantis",
+      "titleZh": "圣托里尼：像极了亚特兰蒂斯的真实海岛",
+      "audioUrl": "./media/extra-audio/w02_extension.mp3",
+      "duration": 43.22,
+      "targetWords": [
+        "similar",
+        "earthquake",
+        "strike",
+        "sink",
+        "remains",
+        "finally"
+      ],
+      "paragraphs": [
+        {
+          "en": "The sunny Greek island of Santorini is famous for its white houses and blue sea. Surprisingly, many historians think Santorini is very similar to the Atlantis described by Plato!",
+          "zh": "阳光明媚的希腊圣托里尼岛以白房子和蓝海闻名。令人惊讶的是，许多历史学家认为圣托里尼和柏拉图笔下的亚特兰蒂斯非常相似！"
+        },
+        {
+          "en": "Thousands of years ago, a huge earthquake and volcano struck Santorini. Part of the island exploded and sank into the ocean, leaving behind a dramatic circle shape. Archaeologists later dug up the remains of an amazing ancient city there.",
+          "zh": "几千年前，一场巨大的地震和火山爆发袭击了圣托里尼。小岛的一部分在喷发中沉入大海，留下了一个震撼的环形轮廓。考古学家后来在那里发掘出了一座惊人古城的遗迹。"
+        },
+        {
+          "en": "Of course, Santorini is smaller than Plato’s island and lies in the Mediterranean Sea, not the Atlantic Ocean. Still, the real disaster may have inspired the legendary story that we finally read today!",
+          "zh": "当然，圣托里尼比柏拉图笔下的岛屿小得多，而且位于地中海而非大西洋。尽管如此，这场真实的灾难或许正是我们今天读到的传奇故事的灵感来源！"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w2ex1",
+          "skillTag": "DETAIL",
+          "questionEn": "Why does Santorini look like a circle today?",
+          "options": [
+            {
+              "key": "a",
+              "text": "People built a round wall around it."
+            },
+            {
+              "key": "b",
+              "text": "A volcano and earthquake made part of it sink into the sea."
+            },
+            {
+              "key": "c",
+              "text": "It was moved from the Atlantic Ocean."
+            }
+          ],
+          "answer": "b",
+          "clueZh": "回看第二段：earthquake and volcano struck ... sank into the ocean.",
+          "explanationZh": "地震与火山爆发导致岛屿一部分沉入海中，形成了环形外观。"
+        },
+        {
+          "id": "w2ex2",
+          "skillTag": "INFERENCE",
+          "questionEn": "What is one difference between Santorini and Plato’s Atlantis?",
+          "options": [
+            {
+              "key": "a",
+              "text": "Santorini is in the Mediterranean Sea, not the Atlantic Ocean."
+            },
+            {
+              "key": "b",
+              "text": "Santorini never had any people living on it."
+            },
+            {
+              "key": "c",
+              "text": "Santorini is much larger than Atlantis."
+            }
+          ],
+          "answer": "a",
+          "clueZh": "回看第三段：lies in the Mediterranean Sea, not the Atlantic Ocean.",
+          "explanationZh": "地理位置和大小都不同，因此学者只是推测圣托里尼可能给了柏拉图灵感。"
+        }
+      ]
+    }
+  }
+}
